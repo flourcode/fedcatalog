@@ -51,6 +51,13 @@ last 365 days, so Initial Implementation listings appear without reviving
 2018-era leftovers), flags pages where the two files disagree, and excludes
 delisted offerings from lists and counts while keeping their pages.
 
+## The changelog no longer names offerings (fixed Dec 17, 2026)
+In late 2026 FedRAMP removed the vendor (`csp`) and offering (`cso`) names from `fedramp-status-changelog.json`; each row now has only the
+FedRAMP ID. `build.py` crashed on that (`KeyError: 'csp'`) and the nightly job failed for weeks. Names now come from `change_names()` in
+`build.py`, in this order: the daily record, FedRAMP's package file, then `src/data/changelog_names.json` (names saved from the old
+changelog, plus any that `src/refresh_names.py` fetches each night from FedRAMP's `products/<ID>.json` files). An ID with no name anywhere
+is left off the New page, the feed and the catalog until one appears. Nothing in the build reads `x['csp']` from the raw file any more.
+
 ## Other generated outputs
 `feed.xml` — RSS of the last 60 FedRAMP status changes (linked from every page's
 head and the New page). `sitemap.xml` is an index of four sitemaps. The 20x page

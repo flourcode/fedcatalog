@@ -18,10 +18,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out the repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
@@ -45,6 +45,10 @@ jobs:
           curl -fsSL https://raw.githubusercontent.com/FedRAMP/marketplace-fedramp-gov-data/main/fedramp-frc-cso-pkg.json -o /tmp/frc.json
           python3 -c "import json; json.load(open('/tmp/frc.json'))"
           cp /tmp/frc.json src/data/fedramp-20x.json
+
+      - name: Name the offerings the changelog lists by ID only (skipped on failure)
+        continue-on-error: true
+        run: python3 src/refresh_names.py
 
       - name: Generate the site
         run: python3 src/build.py

@@ -1,0 +1,3741 @@
+{
+"note": "Vendor and offering names by FedRAMP ID, saved from FedRAMP's status changelog as of 2026-09-11. FedRAMP removed the names from that file in late 2026; build.py reads this as a fallback. Safe to add entries by hand.",
+"names": {
+"F1206061350": [
+"CGI Federal",
+"CGI Federal IaaS Cloud"
+],
+"F1206061353": [
+"Akamai",
+"Content Delivery Services"
+],
+"F1206111371": [
+"CoSo Cloud, LLC.",
+"Knox Systems"
+],
+"AGENCYAMAZONEW": [
+"Amazon",
+"AWS US East/West"
+],
+"AGENCYNITCIAAS": [
+"United States Department of Agriculture",
+"vGov"
+],
+"AGENCYHUDSAAS": [
+"AINS dba OPEXUS",
+"AINS dba OPEXUS - eCase"
+],
+"F1208031461": [
+"IBM",
+"IBM Platform Services for Government"
+],
+"F1209041518": [
+"Oracle",
+"Federal Managed Cloud Services"
+],
+"F1301251880": [
+"Economic Systems",
+"Economic Systems Federal Human Resources Navigator"
+],
+"F1206061351": [
+"Oracle",
+"Oracle Service Cloud (OSvC)"
+],
+"AGENCYWC2": [
+"United States Department of the Treasury",
+"Treasury Cloud Moderate"
+],
+"AGENCYMAX": [
+"OMB",
+"MAX.gov Shared Services"
+],
+"FR2108649352": [
+"Tyler Federal, LLC",
+"Tyler Federal Product Suite"
+],
+"AGENCYSF": [
+"Salesforce",
+"Salesforce Government Cloud"
+],
+"F1405214357": [
+"PowerTrain Inc.",
+"PowerTrain Government Learning Enclave - SaaS"
+],
+"F1510137547": [
+"Rackspace Government Solutions",
+"Rackspace Government Cloud"
+],
+"F1301101857": [
+"OpenText",
+"OpenText™ Core Application Security (Fortify On Demand)"
+],
+"F1301091856": [
+"Virtustream",
+"Federal Cloud (VFC)"
+],
+"F1210011608": [
+"Appian",
+"Appian Government Cloud - Moderate"
+],
+"MSO365MT": [
+"Microsoft",
+"Microsoft 365 Government Community Cloud & Supporting Services"
+],
+"F1302201919": [
+"Acquia Inc.",
+"Acquia Cloud"
+],
+"F1507317125": [
+"Decision Lens Inc.",
+"Decision Lens Software"
+],
+"F1506246782": [
+"Complete Discovery Source",
+"Complete Discovery Source Federal Cloud (CDS-F)"
+],
+"F1309252456": [
+"Rectitude 369",
+"Rectitude 369 Government Cloud (Formerly GDT)"
+],
+"F1311222650": [
+"MIS Sciences Corporation",
+"GovPoint Cloud Services"
+],
+"F1303191948": [
+"MAXIMUS Inc.",
+"MAXIMUS Cloud"
+],
+"F1506046707": [
+"Unison",
+"Contracting SaaS"
+],
+"F1408115175": [
+"Huddle US",
+"Huddle Enterprise Cloud Content Collaboration and File Sharing Portal for Government"
+],
+"F1206191394": [
+"Avue Technologies",
+"Avue Digital Services"
+],
+"FR1833967442": [
+"Contegix",
+"Valiantys Federal (Formerly Contegix)"
+],
+"F1403283529": [
+"Project Hosts Inc.",
+"GSS One - Azure"
+],
+"F1212191840": [
+"Box Inc.",
+"Box Enterprise Cloud Content Collaboration Platform"
+],
+"F1311252651": [
+"ESRI",
+"Esri Managed Cloud Services Advanced Plus"
+],
+"F1304012002": [
+"Oracle",
+"Oracle Service Cloud (DOD)"
+],
+"F1311252652": [
+"Granicus",
+"GovDelivery Communications Cloud"
+],
+"SOCRATA": [
+"Tyler Technologies Data & Insights",
+"Tyler Data Platform, powered by Socrata"
+],
+"F1207261443": [
+"Skillsoft",
+"Private Cloud"
+],
+"F1509217359": [
+"Cornerstone OnDemand",
+"Cornerstone Galaxy"
+],
+"F1511207635": [
+"Cisco Systems Inc.",
+"Webex for Government"
+],
+"F1605027893": [
+"DocuSign",
+"DocuSign CLM"
+],
+"F1305012100": [
+"Leidos Digital Solutions, Inc.",
+"in3sight"
+],
+"F1603047866": [
+"Amazon",
+"AWS GovCloud"
+],
+"F1302271924": [
+"BlackBerry",
+"BlackBerry Cloud - AtHoc Services for Government"
+],
+"F1508207205": [
+"Qualys",
+"Qualys Cloud Platform"
+],
+"F1506256801": [
+"MSM Group, Inc.",
+"iSite Contract Management Portal"
+],
+"F1508127183": [
+"NetComm",
+"Beacon"
+],
+"F1510057481": [
+"BMC Software",
+"BMC Helix"
+],
+"F1602257856": [
+"SAP National Security Services Inc. (SAP NS2)",
+"DoD Cloud Intelligent Enterprise – DD-CIE"
+],
+"F1510017461": [
+"Unison",
+"FedConnect"
+],
+"F1512017637": [
+"Trellix",
+"Trellix Email Security GovCloud"
+],
+"F1304222071": [
+"Proofpoint, Inc.",
+"Proofpoint Email Archive"
+],
+"F1210161615": [
+"Deloitte",
+"Evidence Management System (EMS)"
+],
+"F1512167750": [
+"Okta",
+"Okta IDaaS Regulated Cloud"
+],
+"F1511167634": [
+"Kiteworks USA, LLC",
+"Kiteworks Federal Cloud"
+],
+"F1507116930": [
+"Ivanti",
+"Ivanti Neurons for MDM (Formerly MobileIron)"
+],
+"F1602057825": [
+"TRAPWIRE",
+"TRAPWIRE Threat Detection and Analysis System"
+],
+"F1502276491": [
+"Knight Point Systems",
+"CloudSeed"
+],
+"F1404043549": [
+"Accenture Federal Services",
+"Accenture Federal Cloud ERP"
+],
+"F1605107897": [
+"Cisco Systems Inc.",
+"Cisco Cloudlock for Government"
+],
+"F1604017885": [
+"Cisco Systems Inc.",
+"Cisco Unified Communications Manager Cloud for Government (Cisco UCM Cloud for Government)"
+],
+"F1607067912": [
+"18F - 18F Cloud.gov",
+"CG-TTS - Cloud.Gov"
+],
+"F1606097904": [
+"Qualtrics",
+"Qualtrics XM Platform"
+],
+"F1602167854": [
+"BlackBerry",
+"BlackBerry CylanceProtect & CylanceOptics"
+],
+"F1609087941": [
+"CFI Group",
+"Customer Feedback Management System (CFMS)"
+],
+"F1603227880": [
+"Oracle",
+"Taleo Cloud - U.S. Government Cloud"
+],
+"F1608097919": [
+"PTC",
+"PTC Cloud Services"
+],
+"F1610037949": [
+"mLINQS",
+"mLINQS Hosting Service"
+],
+"F1607077914": [
+"Oracle",
+"Oracle Enterprise Performance Management (EPM)"
+],
+"F1609267945": [
+"DocuSign",
+"Docusign - IAM eSignature"
+],
+"FR1704655535": [
+"NICE CXone",
+"NiCE CXone Mpower"
+],
+"F1508277234": [
+"Oracle",
+"Government Cloud - Common Controls"
+],
+"F1603157879": [
+"Apptio an IBM company",
+"Apptio for Technology Business Management and Cloud Financial Management (TBM)"
+],
+"FR1716961549": [
+"Peraton Corporation",
+"Next Generation Cloud Platform"
+],
+"F1507136931": [
+"Druva, Inc.",
+"Druva inSync"
+],
+"F1404304159": [
+"DataBank Holdings",
+"FedRAMP Compliant CloudPlus"
+],
+"FR1721059275": [
+"OneStream Software",
+"OneStream Cloud"
+],
+"FR1719841002": [
+"SAP National Security Services Inc. (SAP NS2)",
+"SAP NS2 Cloud Intelligent Enterprise"
+],
+"FR1720454205": [
+"Zscaler, Inc.",
+"Zscaler Internet Access - Government (Secure Web Gateway - vTIC)"
+],
+"FR1726637760": [
+"American Heart Association, Inc.",
+"American Heart Association Precision Medicine Platform(AHA-PMP)"
+],
+"F1512017638": [
+"IdeaScale",
+"IdeaScale Gov"
+],
+"FR1728351539": [
+"MAXIMUS Inc.",
+"Maximus Intelligent Virtual Assistant (MIVA) (formerly MIA)"
+],
+"FR1710033970": [
+"Infor",
+"Infor Government Solutions (IGS) Software as a Service"
+],
+"FR1722462413": [
+"Broadcom",
+"General Support Systems (GSS)"
+],
+"FR1722532017": [
+"stackArmor",
+"Clarity"
+],
+"FR1730334049": [
+"Xerox Corporation",
+"Xerox Managed Print Services for US Government"
+],
+"FR1801046750": [
+"United States Department of the Treasury",
+"Treasury Cloud (TCloud)"
+],
+"FR1724526654": [
+"Intelliworx",
+"Intelliworx Cloud Workflow Platform"
+],
+"FR1800263217": [
+"Innovative Discovery, LLC",
+"Innovative Driven Government Cloud (IDGC)"
+],
+"F1506046708": [
+"Avaya, Inc.",
+"Avaya Government Cloud"
+],
+"FR1807853629": [
+"CrowdStrike, Inc.",
+"Falcon Platform"
+],
+"F1412165928": [
+"Everbridge",
+"Critical Event Management Suite"
+],
+"F1604217888": [
+"Acendre, Inc.",
+"Acendre Talent Management Solution Suite"
+],
+"F1605107898": [
+"VBrick Systems, Inc.",
+"VBrick Rev"
+],
+"FR1814557199": [
+"DNAnexus, Inc.",
+"DNAnexus Platform"
+],
+"F1503096502": [
+"ORock Technologies",
+"ORockCloud"
+],
+"FR1819057982": [
+"The Coleridge Initiative, Inc.",
+"Administrative Data Research Facility (ADRF)"
+],
+"FR1812058188": [
+"GitHub",
+"GitHub Enterprise Cloud"
+],
+"FR1818161169": [
+"MuleSoft",
+"MuleSoft Government Cloud"
+],
+"FR1817874315": [
+"Valimail",
+"Valimail Enforce Platform"
+],
+"FR1814240140": [
+"CircleCI",
+"CircleCI Cloud"
+],
+"FR1820435960": [
+"Adobe",
+"Adobe Creative Cloud for Enterprise"
+],
+"FR1820435961": [
+"Adobe",
+"Adobe Document Cloud including Adobe Acrobat, Adobe Acrobat Sign, Adobe Acrobat AI Assistant, Adobe Acrobat Analyzer, and Adobe Acrobat Services (APIs)"
+],
+"FR1821062403": [
+"Saviynt, Inc.",
+"Saviynt Enterprise Identity Cloud (EIC)"
+],
+"F1306282198": [
+"Pegasystems Inc",
+"Pega Cloud for Government"
+],
+"FR1714261912": [
+"XTec, Incorporated",
+"AuthentX Cloud"
+],
+"FR1811073663": [
+"ESRI",
+"ArcGIS Online (AGO)"
+],
+"FR1819168894": [
+"Proofpoint, Inc.",
+"Proofpoint Targeted Attack Protection"
+],
+"FR1731347234": [
+"Zimperium",
+"Zimperium Mobile Endpoint Cyber Security"
+],
+"F1211011660": [
+"IBM",
+"IBM Cloud for Government"
+],
+"FR1707156421": [
+"Acadis",
+"Acadis Readiness Suite"
+],
+"FR1805752046": [
+"Distributed Solutions, Inc.",
+"AEON"
+],
+"F1603077867": [
+"SMX (Formerly Smartronix)",
+"Elevate Intelligent Automation Platform (IAP)"
+],
+"FR1728053006": [
+"IBM",
+"IBM Automation Services for Government"
+],
+"FR1733061545": [
+"R&K Solutions, Inc",
+"GoRPM"
+],
+"FR1804557312": [
+"Veritone, Inc.",
+"Veritone Intelligent Digital Evidence Management System (iDEMS) for Government"
+],
+"FR1821933307": [
+"Innovest Systems, LLC",
+"Trust & Wealth Management Solutions"
+],
+"F1206081363": [
+"IBM",
+"SmartCloud for Government"
+],
+"FR1832869359": [
+"Adobe",
+"Adobe Analytics"
+],
+"F1305132147": [
+"Ex Libris",
+"Higher-Ed Platform (Alma, Primo, Leganto, Esploro)"
+],
+"FR1802451335": [
+"Human Resources Technologies, Inc. (HRTec)",
+"Federal High Impact Virtualized Environment (FedHIVE)"
+],
+"FR1828574469": [
+"FM:Systems",
+"OpenBlue Employee"
+],
+"FR1828848692": [
+"OneSpan Inc.",
+"OneSpan Sign, E-Signature and Digital Signature Service"
+],
+"FR1829538820": [
+"General Services Administration",
+"Login.gov"
+],
+"FR1726564822": [
+"Workiva",
+"Workiva Platform"
+],
+"FR1831429369": [
+"HireVue",
+"Recruitment Assessments and Video Interviewing"
+],
+"FR1831538827": [
+"Netskope, Inc.",
+"Netskope OneCloud Government"
+],
+"FR1816364586": [
+"Ivanti",
+"Ivanti Neurons for ITSM (Formerly Service Manager)"
+],
+"FR1830842316": [
+"Leidos Digital Solutions, Inc.",
+"IQ FedCloud"
+],
+"F1209051525": [
+"Microsoft",
+"Azure Commercial Cloud"
+],
+"FR1834172478": [
+"Diligent, Inc.",
+"Diligent One Platform (D1P)"
+],
+"FR1720461312": [
+"Proofpoint, Inc.",
+"Proofpoint Email and Information Protection Service"
+],
+"F1607057910": [
+"New Relic",
+"New Relic"
+],
+"FR1823149273": [
+"Duo Security (a Cisco Company)",
+"Duo Federal"
+],
+"FR1818459251": [
+"Sirsi Corporation (SirsiDynix)",
+"EOS.Web"
+],
+"FR1706403967": [
+"Collibra",
+"Collibra Platform for Government (CPG)"
+],
+"FR1815547467": [
+"Relocation Management Worldwide (RMW)",
+"Virtual Employee Network (VEN)"
+],
+"FR1834336116": [
+"Accenture Federal Services",
+"Accenture Extended Detection and Response (XDR) for government"
+],
+"F1603257882": [
+"Oracle",
+"Fusion Cloud"
+],
+"F1305072116": [
+"ServiceNow",
+"Government Community Cloud"
+],
+"FR1907354404": [
+"Adobe",
+"Adobe Campaign"
+],
+"FR1805751477": [
+"Google",
+"Google Services (Google Cloud Platform Products and underlying Infrastructure)"
+],
+"FR1834348080": [
+"GDC Integration, Inc.",
+"General Support System (GSS)"
+],
+"FR1912662229": [
+"KnowBe4, Inc.",
+"KnowBe4 Security Awareness Training"
+],
+"FR1907847653": [
+"TeleTech (TTEC) Services Corporation",
+"Humanify Enterprise - Government (Humanify Enterprise - G)"
+],
+"FR1912671248": [
+"Palantir Technologies Inc.",
+"Palantir Federal Cloud Service – Moderate"
+],
+"FR1825232355": [
+"WellHive Holdings, LLC",
+"WellHive"
+],
+"F1509037239": [
+"Adobe",
+"Adobe Experience Manager Managed Services (AEMMS-GC)"
+],
+"F1509037236": [
+"Adobe",
+"Adobe Connect Managed Services (ACMS-GC)"
+],
+"FR1906353407": [
+"VMware, Inc.",
+"Workspace ONE"
+],
+"F1303221956": [
+"IT-CNP",
+"GovDataHosting Cloud Platform"
+],
+"FR1730866868": [
+"Smartsheet",
+"Smartsheet Gov"
+],
+"F1607197917": [
+"Splunk",
+"Splunk Cloud Platform for FedRAMP Moderate"
+],
+"FR1916055736": [
+"Everlaw, Inc.",
+"Everlaw Platform"
+],
+"FR1913835324": [
+"TalaTek, LLC",
+"TalaTek intelligent Governance and Risk Integrated Solution (TiGRIS)"
+],
+"FR1916254386": [
+"Boomi",
+"Boomi Enterprise Platform"
+],
+"F1603087869": [
+"Microsoft",
+"Azure Government (includes Dynamics 365)"
+],
+"FR2204842850": [
+"Rosalind, Inc.",
+"ROSALIND"
+],
+"FR1918442180": [
+"Bizagi Corp.",
+"Bizagi Cloud for US Government"
+],
+"FR1918740338": [
+"Sumo Logic",
+"Sumo Logic"
+],
+"F1606087903": [
+"Deltek - Replicon",
+"Replicon Cloud Platform (Enterprise Time Tracking Platform)"
+],
+"FR1919750997": [
+"HackerOne",
+"HackerOne Continuous Security Testing Platform"
+],
+"F1603307884": [
+"e-Builder, A Trimble Company",
+"Trimble Unity Construct Government Edition"
+],
+"FR1921944861": [
+"BlackBerry",
+"BlackBerry Government Mobility Suite"
+],
+"FR1919071020": [
+"SentinelOne",
+"SentinelOne Singularity Platform Moderate"
+],
+"FR1832870021": [
+"Adobe",
+"Adobe Learning Manager"
+],
+"FR1823368486": [
+"Cisco AppDynamics",
+"AppDynamics GovAPM"
+],
+"F1605027892": [
+"QuestionMark",
+"Questionmark Government"
+],
+"FR1923039219": [
+"Canon U.S.A., Inc.",
+"Canon Office Cloud – Managed Print Services"
+],
+"F1603297883": [
+"Lookout, Inc.",
+"Lookout Security Platform"
+],
+"FR1912658130": [
+"Datadog",
+"Datadog"
+],
+"FR1918150046": [
+"Geotab",
+"Geotab Telematics Platform Government (GTP Gov)"
+],
+"FR1924942935": [
+"Qgenda, LLC",
+"QGenda"
+],
+"F1506076709": [
+"Blackboard",
+"Blackboard Learn SaaS"
+],
+"FR1823447014": [
+"Slack Technologies",
+"Slack"
+],
+"FR1719759604": [
+"Zscaler, Inc.",
+"Zscaler Private Access - Government (Zero Trust Networking - VPN Replacement)"
+],
+"F1506096710": [
+"Skyhigh Security",
+"Skyhigh Security Service Edge (SSE) Government Cloud Services (Cloud Access Security Broker (CASB) & Secure Web Gateway (SWG) for Cloud) (Formerly McAfee MVISION)"
+],
+"FR1935245314": [
+"Trellix",
+"Trellix GovCloud Security Platform"
+],
+"FR1912051231": [
+"TechTrend, Inc.",
+"Federal GovCloud (FGC) DevSecOps"
+],
+"FR1900048743": [
+"Oracle",
+"Oracle Cloud Infrastructure-Government Cloud"
+],
+"FR1809360201": [
+"Snowflake Inc.",
+"The Data Cloud on AWS US East/West"
+],
+"FR2001462460": [
+"Nintex",
+"Nintex Drawloop DocGen"
+],
+"FR2000174962": [
+"Abbott, Inc.",
+"LibreView for US Government"
+],
+"FR2002448150": [
+"eTRANSERVICES",
+"Universal Design Platform as a Service (UDPaaS), powered by ORockCloud"
+],
+"FR1932554201": [
+"Forcepoint",
+"ONE – Security Service Edge (SSE) – CASB/DLP/SWG/ZTNA/RBI"
+],
+"FR2000945223": [
+"Software AG Government Solutions",
+"ARIS Government Cloud"
+],
+"FR1913470600": [
+"Palo Alto Networks, Inc.",
+"Palo Alto Networks Government Cloud Services"
+],
+"FR2003061248": [
+"Salesforce",
+"Salesforce Government Cloud Plus"
+],
+"FR1910758409": [
+"Mimecast",
+"Incydr Gov"
+],
+"FR1722838693": [
+"Rave Mobile Safety",
+"Rave Safety Platform"
+],
+"FR1809360202": [
+"Snowflake Inc.",
+"The Data Cloud on Azure Government"
+],
+"FR2004753002": [
+"Relativity ODA LLC",
+"RelativityOne Government"
+],
+"FR1712871948": [
+"Oracle",
+"Aconex for Defense"
+],
+"FR2004446306": [
+"Elastic",
+"Elastic Cloud"
+],
+"FR1734750951": [
+"OCLC Incorporated",
+"WorldShare Management Services"
+],
+"FR1821856903": [
+"Zendesk",
+"Zendesk Customer Support and Help Desk Platform"
+],
+"FR2009476860": [
+"Casepoint LLC",
+"Casepoint Government"
+],
+"FR2000951694": [
+"DLH Corporation",
+"DLH Infinibyte Cloud"
+],
+"FR2013059515": [
+"Cofense",
+"Cofense PhishMe"
+],
+"FR2009746321": [
+"United Solutions",
+"US AI"
+],
+"FR2002757173": [
+"Government Retirement & Benefits, Inc.",
+"GRB Platform"
+],
+"FR2016131254": [
+"Dynatrace",
+"Dynatrace Platform"
+],
+"FR2017462201": [
+"Booz Allen Hamilton",
+"Supply Chain Master Catalog (SCMC) Government Cloud Solution"
+],
+"FR2014363920": [
+"Enel X North America",
+"Exchange Platform"
+],
+"FR1916163735": [
+"VMware, Inc.",
+"VMware Government Services (VGS)"
+],
+"FR1923743650": [
+"Automattic, Inc.",
+"WordPress VIP Go"
+],
+"FR2004146362": [
+"MediaLab, Inc.",
+"MediaLab Federal"
+],
+"FR1902240018": [
+"MDRC",
+"SPROUT"
+],
+"FR1718334757": [
+"ID.me",
+"ID.me Identity Gateway"
+],
+"FR2009760876": [
+"ZibaSec, Inc.",
+"PhishTACO"
+],
+"FR1704369518": [
+"Accenture Federal Services",
+"Accenture Insights Platform (AIP) For Government"
+],
+"FR2025827270": [
+"AvePoint Inc.",
+"AvePoint Online Services for US Government (AOS-UG)"
+],
+"FR2028534270": [
+"Trello",
+"Trello Enterprise Cloud"
+],
+"FR2001938710": [
+"SailPoint Technologies, Inc. (Pre SCR review)",
+"SailPoint Identity Security Cloud"
+],
+"FR1814276801": [
+"Tenable Public Sector (TPS)",
+"Tenable Government Solutions"
+],
+"FR1930046270": [
+"EnergyCAP LLC.",
+"EnergyCAP"
+],
+"FR1827963145": [
+"Exterro, Inc.",
+"Exterro E-Discovery and Legal Software Platform"
+],
+"FR2028977567": [
+"NetDocuments Software, Inc.",
+"NetDocuments Document Management System (DMS)"
+],
+"FR2017257053": [
+"Infoblox",
+"Infoblox Threat Defense"
+],
+"FR1920363607": [
+"LevelBlue",
+"LevelBlue Threat Detection and Response for Government"
+],
+"FR2100757165": [
+"Research Dataware LLC",
+"IRBNet on GovCloud"
+],
+"FR1819254092": [
+"Citrix",
+"Citrix for Government"
+],
+"F1308202329": [
+"Coupa Software Inc",
+"Coupa Spend Management for Federal"
+],
+"FR2022243058": [
+"CGI Federal",
+"Momentum Enterprise Suite"
+],
+"FR1815734543": [
+"Gordian",
+"Gordian Federal Cloud powered by RSMeans Data"
+],
+"FR1931476240": [
+"Rescale",
+"Rescale Platform"
+],
+"FR2012366611": [
+"Amplifire",
+"Amplifire"
+],
+"FR1722160191": [
+"CORAS",
+"CORAS Federal"
+],
+"FR2025456731": [
+"Vaultara, LLC",
+"Vaultara Flare Services"
+],
+"FR2000939520": [
+"Broad Institute, Inc.",
+"Terra"
+],
+"FR1915765924": [
+"Repario",
+"Repario Government Solutions (RGS)"
+],
+"FR1814168113": [
+"Authentic8, Inc.",
+"Silo"
+],
+"FR2100059668": [
+"OnSolve LLC",
+"OnSolve Platform for Critical Event Management"
+],
+"FR2104942200": [
+"Acuant, Inc.",
+"Connect, Ozone, & Facial Recognition System (COFRS)"
+],
+"FR1901852210": [
+"TERIDA",
+"Terida RegTech Framework - CLASsoft"
+],
+"FR2100740435": [
+"Tango",
+"Tango"
+],
+"FR2106555313": [
+"AchieveIt Online, LLC",
+"AchieveIt"
+],
+"F1206081364": [
+"Google",
+"Google Workspace"
+],
+"FR1728349078": [
+"Hootsuite",
+"Hootsuite Enterprise"
+],
+"FR1901136437": [
+"Synergetics Incorporated",
+"Open Federal Logistics Information System (OpenFLIS)"
+],
+"FR2002367706": [
+"Somnoware Healthcare Systems",
+"Somnoware"
+],
+"FR1915750265": [
+"Continuum GRC, Inc.",
+"ITAM"
+],
+"FR1711262842": [
+"Medallia, Inc.",
+"Medallia GovCloud"
+],
+"FR2017459185": [
+"HP Inc.",
+"Workforce Experience Platform Collaboration"
+],
+"FR2100845343": [
+"DevResults",
+"DevResults"
+],
+"FR2102036897": [
+"Nuance",
+"Nuance Dragon"
+],
+"FR2102652499": [
+"RSA Security LLC",
+"RSA® ID Plus for Government"
+],
+"FR2014656304": [
+"Civis Analytics, Inc.",
+"Civis Platform"
+],
+"FR2029183077": [
+"Cority Software Inc.",
+"CorityOne"
+],
+"FR2104636677": [
+"Ipsos America, Inc.",
+"Ipsos Research"
+],
+"FR2106133460": [
+"Immersion Consulting LLC",
+"Immersion Cloud"
+],
+"FR1924344515": [
+"Wellspring Worldwide, Inc.",
+"Sophia Knowledge Management System"
+],
+"FR2031155471": [
+"Iron Mountain",
+"Iron Mountain InSight"
+],
+"FR1908649566": [
+"Aruba Networks",
+"Aruba Central"
+],
+"FR2023864279": [
+"Datadog",
+"Datadog for Government"
+],
+"FR2106045767": [
+"WingSwept",
+"Case Management & Tracking System (CMTS)"
+],
+"FR2020767053": [
+"Level Access",
+"Accessibility Management Platform (AMP)"
+],
+"FR2113557839": [
+"Yello Dba Recsolu Inc",
+"Yello Government Recruiting Solution"
+],
+"FR2027958176": [
+"Issio Solutions, Inc.",
+"Issio Information System"
+],
+"FR1818240234": [
+"Perceptyx",
+"Perceptyx Insights Platform"
+],
+"FR1902150768": [
+"CloudCheckr, Inc.",
+"CloudCheckr CMx Federal"
+],
+"FR2122150307": [
+"MongoDB",
+"MongoDB Atlas for Government"
+],
+"FR2115384377": [
+"Commvault Systems, Inc.",
+"Commvault Cloud for Government"
+],
+"FR1711546389": [
+"Monster Government Solutions",
+"Monster Hiring Management Enterprise (MHME)"
+],
+"FR2023601671": [
+"eGain Corporation",
+"eGain Suite"
+],
+"FR2118055930": [
+"Motorola Solutions",
+"Motorola Solutions Federal Cloud (MSFC)"
+],
+"FR2000863987": [
+"Cloudflare",
+"Cloudflare for Government"
+],
+"FR2113157410": [
+"Public Health Foundation",
+"TRAIN Learning Network"
+],
+"F1509237360": [
+"Veracode",
+"Veracode Online Security Platform for Government"
+],
+"FR2120962552": [
+"LaunchDarkly",
+"LaunchDarkly"
+],
+"FR2118743892": [
+"Digital.ai",
+"Digital.ai Government Cloud"
+],
+"FR2113748549": [
+"Cisco Systems Inc.",
+"WebEx Contact Center Enterprise for Government (WxCCE-G)"
+],
+"FR2122038682": [
+"iBoss",
+"iboss Government Cloud Platform (IGCP)"
+],
+"FR2033152148": [
+"Seven Bridges Genomics, Inc",
+"Seven Bridges Platform"
+],
+"FR2103344623": [
+"Workday Inc.",
+"Workday Government Cloud (WGC)"
+],
+"FR2118043605": [
+"Skillsoft",
+"Percipio"
+],
+"FR2102577114": [
+"Pitney Bowes",
+"SendPro 360"
+],
+"FR2126176344": [
+"MicroStrategy",
+"MicroStrategy Cloud for Government"
+],
+"FR2115854333": [
+"Conga",
+"Conga Contract Lifecycle Management (CLM)"
+],
+"FR2113346550": [
+"OpenWater Software",
+"OpenWater Awards"
+],
+"FR2135040486": [
+"HealthVerity",
+"Privacy Preserving Records Linkage (PPRL)"
+],
+"FR2112263551": [
+"Ping Identity Corporation",
+"PingOne for Government (In suspension)"
+],
+"FR1834740315": [
+"Databricks, Inc.",
+"Databricks on AWS US East/West"
+],
+"FR2020746034": [
+"Huron Consulting Group",
+"Huron Performance Accelerators"
+],
+"FR2029331613": [
+"Informatica LLC",
+"Informatica Intelligent Cloud Services (IICS)"
+],
+"FR2131553959": [
+"PC Matic",
+"PC Matic Federal Support System"
+],
+"FR2110056334": [
+"Center for Translational Data Science (CTDS), University of Chicago and Open Commons Consortium (OCC)",
+"Gen3 Data Commons Service"
+],
+"FR2128462521": [
+"Juvare, LLC",
+"Juvare Federal Cloud"
+],
+"FR2127765215": [
+"Point Blue Conservation Science",
+"Point Blue Science Cloud"
+],
+"FR2227062482": [
+"Zscaler, Inc.",
+"Zscaler Internet Access - Government (Secure Web Gateway - vTIC) - High"
+],
+"FR2032042635": [
+"WidePoint Integrated Solutions Corp.",
+"Intelligent Technology Management System (ITMS)"
+],
+"FR2129953050": [
+"Manhattan Associates, Inc.",
+"Manhattan Government Cloud"
+],
+"FR2128235497": [
+"Bamboo Health, Inc.",
+"PMP Government-Gateway"
+],
+"FR2127835801": [
+"Snowflake Inc.",
+"The Data Cloud on AWS GovCloud"
+],
+"FR2128562231": [
+"Collabware",
+"Collabspace"
+],
+"FR2135730387": [
+"IBM",
+"IBM Federal HR Cloud"
+],
+"FR2135915901": [
+"Solventum",
+"Solventum RevCycle Health Services Platform"
+],
+"FR2032665434": [
+"Menlo Security",
+"Cloud Security Platform powered by Isolation Core"
+],
+"FR2118555665": [
+"Totara Learning Inc.",
+"Totara Talent Development Government Cloud Platform"
+],
+"FR2035860874": [
+"Global Telehealth Services, inc.",
+"GTS VirtualHealth Platform (GTS-VP)"
+],
+"FR1708752710": [
+"Armedia, LLC",
+"Armedia Content Cloud"
+],
+"FR2032565438": [
+"Kahua, Inc.",
+"Kahua Government Network"
+],
+"FR1824057433": [
+"Microsoft",
+"Microsoft 365 Government Community Cloud-High"
+],
+"FR2035056105": [
+"Bluescape",
+"Bluescape with n8n for Government"
+],
+"FR2225648574": [
+"Mathematica Inc.",
+"Mathematica Cloud Support System"
+],
+"FR2202555908": [
+"Pexip Inc.",
+"Pexip Government Cloud (PGC)"
+],
+"FR1825941347A": [
+"Zoom Video Communications, LLC",
+"Zoom for Government"
+],
+"FR2308159208": [
+"Snowflake Inc.",
+"The Data Cloud on AWS GovCloud (High)"
+],
+"FR2018946952": [
+"CGI Federal",
+"Sunflower Asset Management Cloud (SAMC)"
+],
+"FR2134635186": [
+"Synack",
+"On-Demand Security Testing Platform"
+],
+"FR2130949241": [
+"StackArmor",
+"Rally"
+],
+"FR2031222637": [
+"Aurigo Software Technologies, Inc.",
+"Masterworks Cloud Platform"
+],
+"FR2207643307": [
+"Wolters Kluwer",
+"TeamMate FedRAMP"
+],
+"FR2131856836": [
+"Okta",
+"Okta IDaaS Government High Cloud (GHC)"
+],
+"FR2134254227": [
+"Devo",
+"Devo.Gov-US"
+],
+"FR2203952548": [
+"Equifax",
+"Equifax Government Data Exchange (EGDE)"
+],
+"FR2200507410": [
+"Copado",
+"Copado GovCloud"
+],
+"FR1703752011": [
+"Axon",
+"US Axon FedCloud - High"
+],
+"FR2016962740": [
+"Eightfold AI Inc.",
+"Eightfold Talent Intelligence Platform (TIP)"
+],
+"FR2212912561": [
+"Itamar Medical",
+"Itamar Dispatcher Cloud (IDC)"
+],
+"FR1730842236": [
+"T-Metrics, Inc.",
+"T-Metrics Cloud Contact Center (TCCC)"
+],
+"FR2108360349": [
+"Adobe",
+"Adobe Acrobat Sign for Government"
+],
+"F1607077914A": [
+"Oracle",
+"Oracle Enterprise Performance Management (EPM)"
+],
+"FR2200458671": [
+"3M",
+"Grouper Plus Content Services (GPCS)"
+],
+"FR2034966708": [
+"End To End Computing",
+"Singularity"
+],
+"FR2214346691": [
+"Secunetics, Inc.",
+"Gobo Framework (Gobo)"
+],
+"FR2317139564": [
+"Articulate Global LLC",
+"Articulate 360"
+],
+"FR2125059322": [
+"Center for Translational Data Science (CTDS)",
+"Gen3 Data Ecosystems Platform"
+],
+"F1212191840A": [
+"Box Inc.",
+"Box Enterprise Cloud Content Collaboration Platform"
+],
+"FR2001619708": [
+"CyberArk Software LTD",
+"CyberArk Endpoint Privilege Manager (EPM) for Government"
+],
+"FR2001619337": [
+"CyberArk Software LTD",
+"CyberArk Identity for Government"
+],
+"FR2125653037": [
+"Qlik Technologies Inc.",
+"Qlik Cloud Government"
+],
+"FR2132958724": [
+"UiPath",
+"Automation Cloud Public Sector"
+],
+"FR2213722684": [
+"Spider Strategies",
+"Spider Impact for Government"
+],
+"FR2102031769": [
+"Red Hat",
+"Red Hat OpenShift Service on AWS (ROSA)"
+],
+"FR2127044166": [
+"Iron Bow",
+"TriageXpert Cloud"
+],
+"FR2131766015": [
+"Genesys",
+"Genesys Cloud CX"
+],
+"FR2206159758": [
+"Merlin International",
+"Constellation GovCloud (CGC)"
+],
+"FR2210352243": [
+"SAS Institute, Inc.",
+"SAS AI and Analytics for Government on FedRAMP"
+],
+"FR2116544598": [
+"Keeper Security",
+"Keeper Security Government Cloud Password Manager and Privileged Access Manager"
+],
+"FR2219763604": [
+"Zscaler, Inc.",
+"Zscaler Private Access - Government (Zero Trust Exchange - VPN Replacement)"
+],
+"FR2134455708": [
+"Nucleus Security, Inc",
+"Nucleus for Government (NucleusGov)"
+],
+"FR2031936863": [
+"Armis Federal LLC",
+"Armis FedRAMP Edition (AFE)"
+],
+"FR2110342613": [
+"Tanium",
+"Tanium Cloud for US Government (TC-USG)"
+],
+"FR2118080669": [
+"Knightscope, Inc.",
+"Knightscope Autonomous Security Robot (Knightscope ASR)"
+],
+"FR2001938710A": [
+"SailPoint Technologies, Inc.",
+"SailPoint Identity Security Cloud"
+],
+"FR2135637226": [
+"Pearson VUE",
+"Pearson Federal Cloud System"
+],
+"FR2035740126": [
+"Sprinklr, Inc.",
+"Sprinklr CXM for Government (CXM)"
+],
+"FR2220549818": [
+"CirrusMD",
+"CirrusMD Virtual Health Chat for Government"
+],
+"FR2207359708": [
+"Evidence Prime",
+"Laser AI"
+],
+"FR2216663607": [
+"Wickr an Amazon Web Services (AWS) Company,",
+"Wickr for Government (WickrGov)"
+],
+"FR2112152882": [
+"Datavant",
+"Datavant Cloud"
+],
+"FR2110251776": [
+"Ontario Systems, LLC d/b/a Finvi",
+"Ontario Cloud Federal (OCF)"
+],
+"FR2217348295": [
+"NetApp",
+"Cloud Insights"
+],
+"FR2113741974": [
+"Meridian Knowledge Solutions",
+"Meridian Learning Management System (LMS)"
+],
+"FR1721059275A": [
+"OneStream Software",
+"OneStream Cloud - High"
+],
+"FR2226322745": [
+"Autodesk",
+"Autodesk for Government"
+],
+"FR2131832443": [
+"Datarobot",
+"Datarobot Government Cloud (DGC)"
+],
+"FR2222167230": [
+"OwnBackup",
+"Own Government Cloud"
+],
+"FR2118442111": [
+"KUDO, Inc.",
+"KUDO for Government (KFG)"
+],
+"F1305012100A": [
+"1901 Group",
+"in3sight High"
+],
+"FR2210851632": [
+"GetWellNetwork",
+"GetWellNetwork  - Get Well Anywhere - Federal"
+],
+"FR2201340492": [
+"KnowBe4, Inc.",
+"KnowBe4 Platform"
+],
+"FR2218073444": [
+"Lucid Software, Inc.",
+"Lucid GovSuite"
+],
+"FR2023666173": [
+"Scale AI, Inc",
+"Scale AI Data Platform"
+],
+"FR2125561001": [
+"Unqork, Inc.",
+"Unqork for Government"
+],
+"FR2229720196": [
+"Mural Tactivos Inc., DBA Mural",
+"Mural for Government"
+],
+"FR2213764335": [
+"Noblis",
+"RunCyberAssurance"
+],
+"FR2301844932": [
+"Orca Security",
+"Orca Cloud Security Platform"
+],
+"FR2203732438": [
+"OpenText",
+"OpenText Cloud for Government"
+],
+"FR2208555094": [
+"UberEther",
+"IAM Advantage"
+],
+"FR2235229299": [
+"Paperless Innovations, Inc.",
+"Actus"
+],
+"FR2212874638": [
+"Acumen, LLC",
+"SkyShaper Technologies"
+],
+"FR1927682057": [
+"M.C. Dean, Inc.",
+"InfraLink"
+],
+"FR2230252267": [
+"Slack Technologies",
+"GovSlack"
+],
+"FR2214154985": [
+"Nuix US Government",
+"Nuix Discover for Government"
+],
+"FR2218359666": [
+"Haivision Systems, Inc.",
+"Haivision Hub for Government (HUB-GOV)"
+],
+"FR2235965777": [
+"Mark43, Inc.",
+"Mark43 Public Safety Platform (PSP)"
+],
+"FR2230244107": [
+"Illumio, Inc.",
+"Illumio Government Cloud"
+],
+"FR2307441316": [
+"Absolute Security",
+"Absolute Secure Endpoint Product Suite"
+],
+"FR2226228379": [
+"Trend Micro Inc.",
+"Trend Cloud One for Government"
+],
+"F1605037894": [
+"Virtru",
+"Virtru Data Security Platform"
+],
+"FR2215658386": [
+"Esper, Inc.",
+"Esper Regulatory Workflow and Policy Manager"
+],
+"FR2119265538": [
+"NEOGOV",
+"NEOGOV Cloud"
+],
+"FR2300457485": [
+"Project Hosts Inc.",
+"GSS One - AWS"
+],
+"F1602057825A": [
+"TRAPWIRE",
+"TRAPWIRE Threat Detection and Analysis System"
+],
+"FR2231648178": [
+"Onspring Technologies, LLC",
+"Onspring GovCloud"
+],
+"FR2231070252": [
+"BeyondTrust",
+"BeyondTrust Identity Security For Government"
+],
+"FR2012534927": [
+"Cisco Systems, Inc.",
+"Cisco Catalyst SD-WAN for Government (SDWAN-G)"
+],
+"FR2226231529": [
+"Trend Micro Inc.",
+"Trend Vision One for Government"
+],
+"FR2234550858": [
+"Concur Technologies, Inc.",
+"Concur Cloud for Public Sector"
+],
+"FR2231052341": [
+"Qualys, Inc.",
+"Qualys Government Platform"
+],
+"FR2105946715": [
+"Netskope, Inc.",
+"Netskope NewEdge Government."
+],
+"FR2230451369": [
+"Snyk",
+"Snyk for Government"
+],
+"FR2226846287": [
+"National Institute of Building Sciences (NIBS)",
+"ProjNet™"
+],
+"FR2229642430": [
+"Lumen",
+"Cloud Contact Center"
+],
+"FR2102758152": [
+"Juniper Networks",
+"Juniper Mist"
+],
+"FR2314156865": [
+"Splunk",
+"Splunk Cloud Platform for FedRAMP High"
+],
+"FR2228932729": [
+"QuestionPro Gov",
+"QuestionPro Gov (QPG)"
+],
+"FR1935245314A": [
+"Trellix",
+"Trellix GovCloud Security Platform"
+],
+"FR2304757473": [
+"Cisco Systems Inc.",
+"Cisco Security Cloud for Government"
+],
+"FR2210666939": [
+"Melissa",
+"Melissa GovCloud Address Suite"
+],
+"FR2133141131": [
+"Nintex",
+"Nintex Automation GE Platform"
+],
+"FR2102543861": [
+"Securonix, Inc.",
+"Securonix Security Operations and Analytics Platform"
+],
+"FR2231561929": [
+"Siemens Government Technologies",
+"Mendix Cloud for Government"
+],
+"FR2317253567": [
+"Palo Alto Networks, Inc.",
+"GCS-HIGH"
+],
+"FR1916744879": [
+"Proofpoint, Inc.",
+"Proofpoint Security Awareness Training"
+],
+"FR2122140784": [
+"Covergent Solutions Inc dba Exiger Government Solutions (EGS)",
+"Exiger Federal Cloud (EFC)"
+],
+"FR1811073663A": [
+"ESRI",
+"ArcGIS Online (AGO)"
+],
+"FR2214150164": [
+"Quzara, LLC.",
+"Quzara Cybertorch (SOC-as-a-Service)"
+],
+"FR2308034636": [
+"Wiz, Inc.",
+"Wiz Moderate for U.S. Government"
+],
+"FR2224739070": [
+"National Resident Matching Program",
+"iMatch"
+],
+"FR1919071020A": [
+"SentinelOne",
+"SentinelOne Singularity Platform High"
+],
+"FR2135043135": [
+"SRR International,Inc.",
+"CloudLCMS"
+],
+"FR2315535023": [
+"Cisco Systems Inc.",
+"Cisco Meraki for Government"
+],
+"FR2234963115": [
+"NCR Government, LLC",
+"NCR VOYIX GOVERNMENT CLOUD"
+],
+"FR2306445868": [
+"Cohesity",
+"Cohesity Cloud Services for Government"
+],
+"FR2309954376": [
+"RecAccess",
+"RecAccess"
+],
+"FR2316433331": [
+"USU Solutions Inc.",
+"USU IT Asset Management"
+],
+"FR2304546222": [
+"My Business Matches",
+"Vendor Event & Business Matchmaking Platform"
+],
+"FR2232465502": [
+"Broadcom",
+"Symantec Gov Cloud Security (GCS)"
+],
+"FR2234256499": [
+"Rubrik",
+"Rubrik Security Cloud - Government (RSC-G)"
+],
+"FR2322856433": [
+"FedCloudIA",
+"FedCloudIA"
+],
+"FR2324740262": [
+"Databricks, Inc.",
+"Databricks on AWS GovCloud"
+],
+"FR2322855016": [
+"ProjectTeam, Inc.",
+"ProjectTeam for Government (Construction Project and Program Management)"
+],
+"FR2313477206": [
+"Quadient inc.",
+"S.M.A.R.T. - Federal Editions"
+],
+"FR2326238680": [
+"Uptake Technologies Inc.",
+"Uptake Federal"
+],
+"FR2215946050": [
+"MicroFocus",
+"ITMX Platform featuring Service & Asset Management, Universal Discovery, CMDB and Project & Portfolio Management"
+],
+"FR2318956176": [
+"BetterUp, Inc.",
+"BetterUp for Government"
+],
+"FR2208161949": [
+"Crestron Electronics Inc",
+"Crestron XiO Cloud"
+],
+"FR2324454026": [
+"FM:Systems",
+"OpenBlue Workplace"
+],
+"FR2328145448": [
+"Chargie, LLC",
+"Electric Vehicle Infrastructure Platform for Government"
+],
+"FR2310974411": [
+"PagerDuty",
+"PagerDuty Operations Cloud"
+],
+"FR2324445481": [
+"MCG Energy Solutions, LLC",
+"MCG Applications and Hosting"
+],
+"FR2224752400": [
+"Privoro LLC",
+"Privoro Fulcrum Cloud"
+],
+"FR2216047656": [
+"Rapid7",
+"InsightCloudSec for Government"
+],
+"FR2325657620": [
+"Content Guru",
+"Storm Cloud Contact Center"
+],
+"FR2110836406": [
+"Trustwave Government Solutions",
+"Trustwave Fusion"
+],
+"FR2332852130": [
+"Medallia Inc.",
+"Mindful by Medallia"
+],
+"FR2332984245": [
+"ChargePoint, Inc.",
+"CP Fed Cloud"
+],
+"FR2315464863": [
+"Palantir Technologies",
+"Palantir Federal Cloud Service – Supporting Services (PFCS-SS)"
+],
+"FR2434554673": [
+"Palantir Technologies Inc.",
+"Palantir Federal Cloud Service - High"
+],
+"FR2330939028": [
+"Aqua Security Software Inc.",
+"Aqua Platform for Government"
+],
+"FR2318051429": [
+"Appian",
+"Appian Government Cloud - High"
+],
+"FR2327655698": [
+"Gallery Systems",
+"TMS Gov Cloud Suite"
+],
+"FR2333756970": [
+"Axiad IDS Inc.",
+"Axiad Conductor"
+],
+"FR2326654692": [
+"Aprimo US, LLC",
+"Aprimo"
+],
+"FR2334358600": [
+"Loop Global Inc.",
+"Loop Electric Vehicle Charging Network-Gov (LEVCN-GOV)"
+],
+"F1507136931A": [
+"Druva, Inc.",
+"Druva Data Resiliency Cloud"
+],
+"FR2028958787": [
+"Signature Performance, Inc.",
+"ClaimsXM"
+],
+"FR2214062312": [
+"Actsoft, Inc",
+"Actsoft Workforce Manager for Gov."
+],
+"FR2207365631": [
+"Consensus Cloud Solutions",
+"Enterprise Cloud Fax Government (ECFax)"
+],
+"FR1824038232": [
+"Nutanix",
+"Nutanix Government Cloud Services"
+],
+"FR2311952621": [
+"Ernst & Young LLP",
+"EY Grants Accelerator"
+],
+"FR2331752409": [
+"Lexmark",
+"Managed Print Service"
+],
+"FR2313074636": [
+"Conquest Cyber",
+"ARMED ATK GOV"
+],
+"FR2219453187": [
+"Siemens Government Technologies",
+"Siemens Defense Cloud"
+],
+"FR2401839361": [
+"Ask Sage, Inc.",
+"Ask Sage"
+],
+"FR2234334891": [
+"Glassbeam, Inc.",
+"Glassbeam Clinsights"
+],
+"FR1923743650A": [
+"Automattic, Inc.",
+"WordPress VIP"
+],
+"FR2010339248": [
+"Cyxtera Federal Group, Inc.",
+"Cyxtera Platform Government Edition"
+],
+"FR2334936522": [
+"Socure, Inc.",
+"Socure for Government (SocureGov)"
+],
+"FR2405153785": [
+"Google LLC",
+"Google Cloud VMware Engine (GCVE)"
+],
+"FR2403745080": [
+"ATOM EVSE",
+"Atom Power, Inc - ATOM EVSE"
+],
+"FR2401047002": [
+"Axonius Federal Systems",
+"Axonius Asset Cloud"
+],
+"FR2215871648": [
+"Iron Mountain",
+"Iron Mountain InSight on AWS"
+],
+"FR1807853629A": [
+"CrowdStrike, Inc.",
+"CrowdStrike Falcon Platform for Government"
+],
+"FR2226144516": [
+"MARi, LLC",
+"MARi"
+],
+"FR2215045786": [
+"Tenable",
+"Tenable Cloud Security for US Government - Ermetic"
+],
+"FR2309381948": [
+"Elekta Solutions",
+"Elekta ProKnow Federal"
+],
+"FR1813457235": [
+"NeoSystems LLC",
+"NeoSystems.Cloud"
+],
+"FR2409367364": [
+"Pagefreezer Software Inc.",
+"Pagefreezer Website Archiving"
+],
+"FR2335047392": [
+"3rd Eye Technologies, Inc.",
+"Mystic Message Archival"
+],
+"FR2124663764": [
+"Intrepid Networks LLC",
+"Intrepid Networks Government Platform (INGP)"
+],
+"FR2403936773": [
+"Telos Corporation",
+"Xacta SaaS"
+],
+"F1403283529A": [
+"Project Hosts Inc.",
+"GSS One - Azure"
+],
+"FR2309544938": [
+"Cloudera Government Solutions, Inc",
+"Cloudera for Government"
+],
+"FR2102031769A": [
+"Red Hat",
+"Red Hat OpenShift Service on AWS (ROSA)"
+],
+"FR2413937284": [
+"Relias LLC",
+"Relias Platform"
+],
+"FR2401742096": [
+"WillCo Tech",
+"CyberSTAR™"
+],
+"FR2326541252": [
+"Cisco Systems Inc.",
+"Cisco Defense Orchestrator (CDO) for Government"
+],
+"FR2412759343": [
+"Cisco Systems Inc.",
+"Cisco Federal Operational Stack (Fed Ops Stack)"
+],
+"FR2323258199": [
+"Cornerstone OnDemand, Inc.",
+"Cornerstone Unified Talent Management Suite (CUTMS) – GovCloud"
+],
+"FR2402468053": [
+"Darktrace Federal Inc.",
+"Cyber AI Mission Defense and Email Protection"
+],
+"FR2417469779": [
+"IBM",
+"IBM Envizi ESG Reporting"
+],
+"FR2330135650": [
+"Eptura, Inc",
+"Archibus"
+],
+"FR2335850270": [
+"Movius Interactive Corporation",
+"Movius MultiLine and Movius Decentralized Distributed Secure Communications"
+],
+"FR2411956235": [
+"HB Healthcare Safety, SBC",
+"Healthcare Safeware"
+],
+"FR2207247759": [
+"Deloitte GPS OpenCloud",
+"Deloitte GPS OpenCloud"
+],
+"FR2412746128": [
+"Rebellion Defense",
+"Rebellion Defense Nova SaaS"
+],
+"FR2331349003": [
+"Zeva Incorporated",
+"ZevaCrypt"
+],
+"FR2406453618": [
+"LabArchives",
+"LabArchives for Government (LG)"
+],
+"FR2407275137": [
+"Coralogix Inc.",
+"Coralogix U.S. GovOps"
+],
+"FR2322036060": [
+"Aidin, Inc.",
+"Aidin Post-Acute Referrals Module"
+],
+"FR2406651384": [
+"Precisely Software",
+"Data Integrity Suite for Government"
+],
+"FR2009476860A": [
+"Casepoint LLC",
+"Casepoint Government"
+],
+"FR2415334644": [
+"United States Department of Agriculture",
+"AgCloud Managed Platform Services (AMPS)"
+],
+"FR2410866384": [
+"Second Front Systems",
+"2F Game Warden"
+],
+"FR2335153827": [
+"MasterControl",
+"Quality Excellence Gov (Qx Gov)"
+],
+"FR2411862686": [
+"Alation",
+"Alation Cloud Service"
+],
+"FR2312052740": [
+"VLogic Systems, Inc.",
+"VLogicFM"
+],
+"FR2330638488": [
+"PTFS/Liblime",
+"Bibliovation/Knowvation"
+],
+"FR2410056366": [
+"Avature Federal Platform",
+"Avature Limited"
+],
+"FR2419559532": [
+"USDA DISC",
+"Connect.gov"
+],
+"FR2424553196": [
+"BLINK CHARGING",
+"BLINK GOV"
+],
+"FR2326160742": [
+"PDRI by Pearson",
+"Palladium"
+],
+"FR2424945160": [
+"dMetrics",
+"Minsky No-code ML/NLP Knowledge Graphing Platform"
+],
+"FR2311345531": [
+"Figma",
+"Figma for Government"
+],
+"FR2411959145": [
+"GitLab",
+"GitLab Dedicated for Government"
+],
+"FR2419537309": [
+"DocketScope, Inc.",
+"DocketScope®"
+],
+"FR2421252636": [
+"Varonis",
+"Varonis Data Security Platform"
+],
+"FR2421252644": [
+"Varonis",
+"Varonis DatAdvantage Cloud"
+],
+"FR2317262742": [
+"Ceribell",
+"Ceribell EEG"
+],
+"FR2428549698": [
+"Siemens",
+"EVGateway Digital Environment (EDE)"
+],
+"FR2416859101": [
+"Verkada Inc",
+"Verkada Command Platform"
+],
+"FR2425374322": [
+"BP Pulse",
+"Omega Charge Management System"
+],
+"FR2411443563": [
+"Valley IT Solutions, LLC",
+"Kernos"
+],
+"FR2427252775": [
+"Dejero Labs, Inc.",
+"Dejero Control and Concentrator"
+],
+"FR2428039108": [
+"Siemens AG",
+"DepotFinity"
+],
+"FR2412062433": [
+"Atlassian",
+"Atlassian Government Cloud"
+],
+"FR2428653856": [
+"Tactical Edge",
+"Total Visibility Anywhere"
+],
+"F1306282198A": [
+"Pegasystems",
+"Pega Cloud for Government"
+],
+"FR2427818523": [
+"Feith Sytems and Software, Inc.",
+"RMA iQ™"
+],
+"FR2425960757": [
+"Abnormal AI",
+"Abnormal AI for Government"
+],
+"FR2410060106": [
+"DTEX Systems, Inc.",
+"DTEX InTERCEPT for Government"
+],
+"FR2322741394": [
+"AgileRank",
+"Agile RTLS Suite (A-RTLS)"
+],
+"FR2414718666": [
+"Digital Science UK Limited",
+"Overleaf"
+],
+"FR2425742814": [
+"San Luis Aviation, Inc.",
+"ESChat"
+],
+"FR2416856649": [
+"Creative Veteran Productions",
+"Federal Immersive Learning Management System (FED-ILMS)"
+],
+"FR2333538201": [
+"Hypori, Inc.",
+"Hypori Government Cloud"
+],
+"FR2432218524": [
+"Power Settlements Consulting and Software, LLC (PSCS), a subsidiary of Yes Energy, LLC",
+"PowerCore™ (PC-GOV)"
+],
+"FR1935661915": [
+"WalkMe, Inc",
+"WalkMe DAP"
+],
+"FR2417145078": [
+"Veritas Technologies, LLC",
+"Alta SaaS Protection (ASP)"
+],
+"FR2406760385": [
+"Clarivate Analytics US LLC",
+"Clarivate Intellectual Property AI & Image Search Platform (CIPAI-ISP)"
+],
+"FR2310051488": [
+"Standard Technology Inc.",
+"Contract Management Planning and Surveillance System"
+],
+"FR2330728655": [
+"Chronus LLC",
+"Chronus for Government"
+],
+"FR2031156016": [
+"FormAssembly, Inc.",
+"FormAssembly Gov Cloud"
+],
+"FR2213647361": [
+"Talkdesk",
+"Talkdesk CX Cloud™ Government Edition"
+],
+"FR2429166928": [
+"Ideagen",
+"Ideagen Government Cloud"
+],
+"FR2432940371": [
+"Docebo",
+"Docebo Learning Platform for Gov (DCBO-GOV)"
+],
+"FR2324452533": [
+"Joint Commission Resources",
+"Tracers with AMP®"
+],
+"FR2310956122": [
+"Cyware Labs, Inc.",
+"Cyware Cyber Fusion Center (CFC)"
+],
+"FR2430123303": [
+"Aztec Software",
+"Aztec Learning System"
+],
+"FR2321143030": [
+"Information First, Inc.",
+"Content Manager Records Management Application (RMA) Cloud Service Offering (CSO)"
+],
+"FR2431264500": [
+"AppOmni",
+"AppOmni SaaS Security for Government"
+],
+"FR2418039495": [
+"ScienceLogic, Inc.",
+"ScienceLogic Government Cloud"
+],
+"F1302271924A": [
+"BlackBerry",
+"BlackBerry Cloud - AtHoc Services for Government (High)"
+],
+"FR2135180018": [
+"CuraPatient",
+"Composite Apps/ CuraPatient"
+],
+"FR2431252785": [
+"Splunk LLC",
+"Splunk Observability Cloud for FedRAMP Moderate"
+],
+"FR2113552479": [
+"Knowledge Services",
+"dotStaff"
+],
+"FR2433985791": [
+"Vyond",
+"Vyond for Government"
+],
+"FR2413241182": [
+"Altana",
+"Altana Product Network"
+],
+"FR2425035681": [
+"Verint",
+"Verint Self-Service for Government"
+],
+"FR2232465502A": [
+"Broadcom",
+"Symantec Gov Cloud Security (GCS) - High"
+],
+"FR2505553757": [
+"Turning Point Global Solutions, L.L.C",
+"Network Inventory and Optimization Solution (NiOS®)"
+],
+"FR2334748657": [
+"ThreatConnect",
+"ThreatConnect For Government"
+],
+"FR2422240916": [
+"Rapid7",
+"InsightGovCloud"
+],
+"FR2501644859": [
+"Vibrent Health",
+"Digital Health Research Platform"
+],
+"FR2404453515": [
+"Embrava USA, Inc.",
+"Embrava Device Management System (DMS)"
+],
+"FR2324055183": [
+"Govini",
+"Ark.ai"
+],
+"FR2429249027": [
+"Bonterra",
+"Apricot for Government"
+],
+"FR2312063708": [
+"Wasabi Technologies",
+"Wasabi GovCloud (WGC)"
+],
+"FR2210850126": [
+"Cleartronic, Inc. dba. ReadyOp Communications, Inc.",
+"ReadyOp"
+],
+"FR2235154356": [
+"Lastwall Corp",
+"IDCommand"
+],
+"FR2508262726": [
+"Dexcom Inc.",
+"Dexcom Clarity for Government"
+],
+"FR2409863458": [
+"Confluent Inc.",
+"Confluent Cloud for Government (CCG)"
+],
+"FR2527956755": [
+"Meridian Knowledge Solutions, LLC",
+"Meridian LMS"
+],
+"FR2500837260": [
+"Odaseva",
+"Odaseva GovCloud"
+],
+"FR2502963317": [
+"HP Inc.",
+"HP Managed Services for Government"
+],
+"FR2332364851": [
+"Moveworks",
+"Moveworks GovCloud"
+],
+"FR2410651313": [
+"Dewberry",
+"DimensionalView®"
+],
+"FR2504771625": [
+"ZL Technologies, Inc.",
+"ZL Unified Archive (ZL UA)"
+],
+"FR2430844572": [
+"Oracle",
+"Oracle Guided Learning (OGL)"
+],
+"FR2430847803": [
+"NinjaOne",
+"NinjaOne for Government"
+],
+"FR2428769635XL": [
+"Paramify",
+"Paramify Cloud"
+],
+"FR2510664395": [
+"ExtraHop Networks",
+"ExtraHop RevealX Federal"
+],
+"FR2208837967": [
+"Lifebit Biotech Inc.",
+"Lifebit Federated Trusted Research Environment"
+],
+"FR2504062150": [
+"IBM",
+"IBM Federal ATOM"
+],
+"FR2421035110": [
+"Cellebrite",
+"Cellebrite Government Cloud (CGC)"
+],
+"FR2510634052": [
+"LexisNexis Legal and Professional",
+"Lexis+® for Government"
+],
+"FR2430553984": [
+"Verizon",
+"Verizon Government Cloud"
+],
+"FR2101000225": [
+"PlanStreet",
+"PlanStreet Case Management System"
+],
+"F1606097904A": [
+"Qualtrics, LLC",
+"Qualtrics XM Platform - High"
+],
+"FR2419149007": [
+"GovStrive, LLC",
+"FedSuite"
+],
+"FR2419424565": [
+"Cora Systems",
+"Project Portfolio Management (PPM)"
+],
+"FR2434139202": [
+"Profit Apps Inc",
+"Profit.co"
+],
+"FR2511256483": [
+"PTC, Inc.",
+"PTC ServiceMax Federal"
+],
+"FR2434758320": [
+"Cognitus Consulting LLC",
+"LambdaX Contract Lifecycle Management (CLM) for Government"
+],
+"FR2433976629": [
+"Cervais, Inc.",
+"Cylenium Cloud"
+],
+"FR2514747735": [
+"Valid Evaluation, Inc.",
+"Valid Eval"
+],
+"FR2516834670": [
+"CivicPlus",
+"Social Media Archiving"
+],
+"FR2108731521": [
+"CyLogic",
+"CyCloud for VMware Cloud Foundation"
+],
+"FR2428168490": [
+"LogicMonitor",
+"LM for Gov"
+],
+"FR2516140413": [
+"TransUnion",
+"TruValidate Identity Verification"
+],
+"FR2335051964": [
+"Keyfactor",
+"Keyfactor for Government"
+],
+"FR2409250874": [
+"Security Centric, Inc.",
+"StormCloud Gov"
+],
+"FR2422947547": [
+"GovCollab",
+"GovCollab"
+],
+"FR2513256853": [
+"StackArmor",
+"The Armory"
+],
+"FR2422436886": [
+"Laerdal Labs D.C.",
+"Laerdal -- SimCapture Cloud Government"
+],
+"FR2518163100": [
+"Cisco",
+"Spaces for Government"
+],
+"FR2511048038": [
+"Check Point Software Technologies, Inc.",
+"Check Point Infinity Platform for Government"
+],
+"FR2514356645": [
+"Iron Mountain",
+"Iron Mountain Insight on AWS"
+],
+"FR2221456469": [
+"Bentley Systems, Incorporated",
+"Bentley for Government"
+],
+"FR2515673452": [
+"Beryllium InfoSec, Inc.",
+"Cuick Trac Managed Enclave (CTME)"
+],
+"FR2504944121": [
+"Verizon",
+"Verizon Managed SD WAN"
+],
+"FR2518943913": [
+"SentiLink Corp",
+"SentiLink"
+],
+"FR2514767720": [
+"Mastercard Cybersecurity",
+"RiskRecon Cybersecurity & Privacy - Reporting and Scorecards"
+],
+"FR2514732308": [
+"DOMA Technologies, LLC",
+"DX Engage Government Platform"
+],
+"FR2514451787": [
+"Teradata Corporation",
+"VantageCloud Lake"
+],
+"FR2521554684": [
+"H20.AI for Government",
+"H2O.AI"
+],
+"FR2023864279A": [
+"Datadog",
+"Datadog for Government - High"
+],
+"FR1825232355A": [
+"WellHive Holdings, LLC",
+"WellHive"
+],
+"F1606087903A": [
+"Deltek - Replicon",
+"Replicon Cloud Platform (Enterprise Time Tracking Platform)"
+],
+"FR2522249893": [
+"Bridge Intelligence LLC. dba AssetIntel",
+"Asset Management Suite (AMS)"
+],
+"FR1809360202A": [
+"Snowflake Inc.",
+"The Data Cloud on Azure Government (High)"
+],
+"FR2500967834": [
+"Peniel Solutions, LLC",
+"TransAccess GovCloud Records (GCR)"
+],
+"FR2414158717": [
+"RegScale",
+"RegScale CCM"
+],
+"FR2523656707": [
+"Cisco Systems, Inc.",
+"Cisco ThousandEyes for Government"
+],
+"FR2209555576": [
+"RingMD USA Inc.",
+"RingMD Telemedicine"
+],
+"FR2524416446": [
+"Orbus Software",
+"OrbusInfinity Government"
+],
+"FR2513049676": [
+"22nd Century Technologies Inc.",
+"XtractIQ"
+],
+"FR2520040378": [
+"Infotek Consulting LLC",
+"Infotek Online Services for US Government"
+],
+"FR2024952734": [
+"Egnyte Inc.",
+"Egnyte Platform"
+],
+"FR2525556241": [
+"Vanta",
+"Vanta Trust Management Platform"
+],
+"FR2514624801": [
+"Checkmarx",
+"Checkmarx One for Government (CXG)"
+],
+"FR2523143582": [
+"ETHERFAX",
+"ETHERFAX GovCloud"
+],
+"FR2525662082": [
+"Nexthink",
+"Infinity for Government (NXT-G)"
+],
+"FR2526240411": [
+"Koniag Government Services",
+"Koniag Government Services Electronic Health Record System (KGS EHRS)"
+],
+"FR2525247858": [
+"Databricks, Inc.",
+"Databricks on Azure Commercial"
+],
+"FR2516072131": [
+"Ramp",
+"Ramp for Government (RampGov)"
+],
+"FR2524251176": [
+"LMI Solutions",
+"Atlas by LMI"
+],
+"FR2520254824": [
+"InEight",
+"InEight Document"
+],
+"FR2516365096": [
+"Procore Technologies, Inc",
+"Procore for Government"
+],
+"FR2427142353": [
+"AutoRABIT Holding, Inc.",
+"AutoRABIT for Public Sector - CodeScan & Guard"
+],
+"FR2112348346": [
+"Acalvio Technology",
+"ShadowPlex Platform"
+],
+"FR2523939103": [
+"Elastic Cloud Hosted",
+"Elastic Cloud Hosted - High"
+],
+"FR2512056954": [
+"NORC",
+"Data Enclave Gov"
+],
+"FR2526948870": [
+"Ontic Technologies",
+"Ontic for Government"
+],
+"FR2303852859": [
+"Cocoon Data",
+"SafeShare (SFS)"
+],
+"FR2527955211": [
+"Flock Safety",
+"Flock Safety Platform"
+],
+"FR2524349489": [
+"IBM Envizi ESG Reporting",
+"IBM Data Services for Government"
+],
+"FR2527245282": [
+"Mimic Networks, Inc.",
+"Mimic Enterprise Ransomware Defense Platform (ERDP)"
+],
+"FR2527004900": [
+"RChilli Inc.",
+"RChilli Resume Parser (RRP)"
+],
+"FR2527132001": [
+"Asana Inc.",
+"Asana"
+],
+"FR2600044765": [
+"CoLab",
+"CoLab AI Inc"
+],
+"FR2523857656": [
+"Forescout Technologies, Inc.",
+"Forescout for Government"
+],
+"FR2529113288": [
+"Archive360 platform",
+"Archive360 Platform"
+],
+"FR2226146186": [
+"Agile Fleet",
+"FleetCommander"
+],
+"FR2418550869": [
+"Yardi Systems, Inc.",
+"Yardi Government Cloud (YGC)"
+],
+"FR2502834044": [
+"Trisotech",
+"Digital Enterprise Suite FedRAMP Edition"
+],
+"FR2529360449": [
+"Secureframe",
+"Secureframe Platform"
+],
+"FR2529359931": [
+"Anitian",
+"FedFlex"
+],
+"FR2211452029": [
+"RQI Partners LLC",
+"RQI1Stop"
+],
+"FR2515655059": [
+"Omnissa",
+"Omnissa Government Services"
+],
+"FR2524434194": [
+"ThreatLocker, Inc.",
+"ThreatLocker Zero Trust Platform for Government"
+],
+"FR2503350987": [
+"Artera",
+"Artera Harmony Federal Edition"
+],
+"FR2527234065": [
+"Anomali",
+"Anomali Security Operations Platform (ASOP)"
+],
+"FR2502148523": [
+"Thomson Reuters",
+"Thomson Reuters Legal Research (TR LR)"
+],
+"FR2333543855": [
+"Thomson Reuters",
+"Thomson Reuters Risk & Fraud (TR R&F)"
+],
+"FR2526343759": [
+"OmniSync",
+"OmniSync - TurboInnovate Gov"
+],
+"FR2334756650": [
+"Chainalysis",
+"Reactor"
+],
+"FR2504148525": [
+"Booz Allen Hamilton",
+"Footprint"
+],
+"FR2430741228": [
+"Vasion",
+"Vasion Automate Fed (VAF)"
+],
+"FR2531434700XL": [
+"Spectro Cloud",
+"Palette VerteX"
+],
+"FR2528033654": [
+"Knox Systems",
+"Knox Systems FedRAMP High Managed Platform"
+],
+"FR2502224058": [
+"zLink, Inc.",
+"zLinkFM"
+],
+"FR2527237823": [
+"Ntelsec",
+"SectorNet"
+],
+"FR2532557612": [
+"A-LIGN",
+"A-SCEND"
+],
+"FR2528336463": [
+"Document Storage Systems, Inc. (DSS, Inc.)",
+"DSS Health Cloud (DSSHC)"
+],
+"FR2533155773": [
+"OpenAI",
+"ChatGPT Enterprise and API Platform"
+],
+"FR2533435144": [
+"Syneren Technologies Corporation",
+"Configurable Case Management Application Platform (CMAP)"
+],
+"FR2504154395": [
+"Persona",
+"Persona for Government"
+],
+"FR2308034636A": [
+"Wiz, Inc.",
+"Wiz for U.S. Government"
+],
+"FR2335850594XL": [
+"Filevine",
+"Filevine Platform"
+],
+"FR2531434700": [
+"Spectro Cloud",
+"Palette VerteX"
+],
+"FR2519759620": [
+"Cribl Inc.",
+"Cribl.Cloud Government"
+],
+"FR2531940362": [
+"Sand Solutions Limited Co.",
+"Sand Solutions Government Cloud (SGC2)"
+],
+"FR2531047207": [
+"Unanet",
+"Unanet FedRAMP Moderate Cloud"
+],
+"FR2534547429": [
+"Versa Networks, Inc.",
+"Versa Unified SASE for Government"
+],
+"FR2535435454": [
+"Transform9",
+"Transform9"
+],
+"FR2433985791XL": [
+"Vyond",
+"Vyond for Government"
+],
+"FR2533751675": [
+"LSPedia",
+"OneScan"
+],
+"FR2510341317": [
+"Incode Technologies Inc.",
+"Incode Omni"
+],
+"FR2535459082": [
+"stackArmor",
+"The Armory20x"
+],
+"FR2535459236": [
+"Iron Mountain",
+"Iron Mountain InSight for Government"
+],
+"FR2600167032": [
+"Drata",
+"Drata Trust Management Platform"
+],
+"FR2602138115": [
+"Nozomi Networks Inc.",
+"Vantage for Government"
+],
+"FR2530646153": [
+"QuestionPro, Inc.",
+"QuestionPro Research GovCloud"
+],
+"FR2531062517": [
+"F5, Inc.",
+"F5 Distributed Cloud"
+],
+"FR2432824061": [
+"TimeLooper Xplore",
+"TimeLooper Inc."
+],
+"FR2420341612": [
+"LCptracker Inc",
+"LCPtracker Pro"
+],
+"FR2428740308": [
+"ReliaQuest",
+"GreyMatter for Government"
+],
+"FR2604952026": [
+"Google",
+"Gemini for Government"
+],
+"FR2510550050": [
+"Bugcrowd Inc.",
+"Bugcrowd for Government (BCGOV)"
+],
+"FR2507664687": [
+"BlackLine Systems, Inc.",
+"BlackLine Government Solution"
+],
+"FR2000863987A": [
+"Cloudflare",
+"Cloudflare for Government - High"
+],
+"FR2533440977": [
+"TechnoMile",
+"TechnoMile GovCloud Platform"
+],
+"FR260215856": [
+"SandboxAQ",
+"AQtive Guard"
+],
+"FR2535161278": [
+"Akamai",
+"Akamai Cloud"
+],
+"FR2604643715": [
+"Perplexity AI",
+"Perplexity Enterprise and API Platform"
+],
+"FR2116544598A": [
+"Keeper Security",
+"Keeper Security Government Cloud Password Manager and Privileged Access Manager"
+],
+"FR2604835605": [
+"Longevity Consulting",
+"Riskuity"
+],
+"FR2604952842": [
+"MapLarge Inc.",
+"MapLarge"
+],
+"FR2605341343": [
+"IntelliGRC, Inc.",
+"IntelliGRC"
+],
+"FR2606141075": [
+"Entratus",
+"Entratus Conversational AI Platform"
+],
+"FR2601536221": [
+"Get A-Head",
+"Get A-Head (Keel Mind)"
+],
+"FR2532766956": [
+"IntelliGRC, Inc.",
+"IntelliGRC"
+],
+"FR2409863458XL": [
+"Confluent",
+"Confluent Cloud for Government (CCG)"
+],
+"FR2421943168": [
+"UKG Inc.",
+"UKG Government Cloud"
+],
+"FR2531142081": [
+"ArcSuite AI (Formerly ArcProcure)",
+"ArcSuite AI"
+],
+"FR2534673267": [
+"Oracle Corporation",
+"Oracle Primavera Cloud for Government"
+],
+"FR2518756614": [
+"Exostar",
+"Managed Access Gateway with Managed Microsoft 365"
+],
+"FR2025827270A": [
+"AvePoint Inc.",
+"AvePoint Online Services for US Government (AOS-UG) - High"
+],
+"FR2405880485": [
+"Deltek, Inc.",
+"Costpoint GovCon Cloud Moderate (CP GCCM)"
+],
+"FR2500938675": [
+"Steel Patriot Partners",
+"Federal ZenGRC"
+],
+"FR2530025267": [
+"Caveonix, Inc.",
+"Caveonix"
+],
+"FR2609659556": [
+"Kaseware, Inc",
+"Kaseware Investigative Case Management System"
+],
+"FR2607643783": [
+"PSI Services LLC",
+"Gov Secure Cloud"
+],
+"FR2607654741": [
+"Net-Inspect LLC",
+"Net-Inspect Enterprise Quality Management (EQM)"
+],
+"FR2504154395XL": [
+"Persona Identities, LLC",
+"Persona for Government"
+],
+"FR2520950455": [
+"Andesite AI, Inc.",
+"Andesite Azimuth for Government AAG"
+],
+"FR2611036548": [
+"LexisNexis Risk Solutions",
+"LexisNexis Risk Enterprise Platform"
+],
+"FR2413540464": [
+"Everfox",
+"Everfox ULTRA"
+],
+"FR2502182285": [
+"Security Control LLC (an ISI Company)",
+"Security Control Cloud Software Platform (SCCP)"
+],
+"FR2533236012": [
+"CobbleStone Software",
+"Contract Insight"
+],
+"FR2433446013": [
+"Lifebit Biotech",
+"Lifebit Platform"
+],
+"FR2221161553": [
+"SecurityScorecard, LLC",
+"SecurityScorecard Security Ratings"
+],
+"FR2611539908": [
+"RegDOX Solutions",
+"RegDOX Cloud Security Solutions"
+],
+"FR2323961436": [
+"Claroty",
+"xDome for Government"
+],
+"FR2614439182": [
+"Island",
+"Island Enterprise Platform"
+],
+"FR2615451803": [
+"Aeroplicity Inc.",
+"Aeroplicity"
+],
+"FR2614247985": [
+"Ironclad Inc.",
+"Ironclad CLM"
+],
+"FR2310239588": [
+"Riverbed Technology",
+"Riverbed Platform for Government (RP4G)"
+],
+"FR2410560133": [
+"BlackOhm",
+"Omega Platform"
+],
+"FR2610538972": [
+"Bizzdesign US",
+"Bizzdesign GovCloud"
+],
+"F1208031461A": [
+"IBM",
+"IBM Platform Services for Government"
+],
+"FR2600545894": [
+"Butterfly Network Inc.",
+"Butterfly Network Ultrasound"
+],
+"FR2435353186": [
+"Kiteworks USA, LLC",
+"Kiteworks Secure Gov Cloud"
+],
+"FR2525557617": [
+"InfusionPoints",
+"XBU40"
+],
+"FR2612446381": [
+"Ripcord",
+"Canopy"
+],
+"FR1819254092A": [
+"Citrix Systems, Inc.",
+"Citrix for Government - High"
+],
+"FR2416263030": [
+"CrestPoint Solutions, Inc",
+"CrestPoint Environmental Management Service (CEMS)"
+],
+"FR2434074613": [
+"NormShield, Inc. DBA Black Kite",
+"Third-Party Risk Intelligence System (TRIS)'s"
+],
+"FR2607452240": [
+"IBM",
+"GO.gov"
+],
+"FR2617641654": [
+"911inform",
+"911inform"
+],
+"FR2616782844": [
+"Alclear Healthcare LLC (d/b/a CLEAR)",
+"CLEAR1 Gov"
+],
+"FR2615854261": [
+"Everbridge",
+"Critical Event Management - GovCloud"
+],
+"FR2618046015": [
+"Cyera",
+"Cyera for Government"
+],
+"FR2428769635": [
+"Paramify",
+"Paramify Cloud"
+],
+"FR2612836790": [
+"Wraithwatch Corporation",
+"Wraithwatch Government"
+],
+"FR2618542150": [
+"xAI",
+"Grok for Government"
+],
+"FR2425742814A": [
+"San Luis Aviation, Inc.",
+"ESChat - High"
+],
+"FR2616957286": [
+"Adaptive Protocols, Inc. (Adaptiva)",
+"Adaptiva Onesite Platform"
+],
+"FR2616932229": [
+"Glytec, LLC",
+"Glucommander"
+],
+"FR2619434440": [
+"ASSYST",
+"ComplySyncATO"
+],
+"FR2618648262": [
+"Defense Cybersecurity Group",
+"Midwatch"
+],
+"FR2022963780": [
+"Icertis Inc.",
+"Icertis Contract Intelligence (ICI) for Government"
+],
+"FR2616545789": [
+"Magnet Forensics",
+"Magnet One"
+],
+"FR2609449664": [
+"Pepelwerk LLC",
+"Pepelwerk Government"
+],
+"FR2613731293": [
+"Phenom People, Inc. (Phenom)",
+"Phenom for Government (PHGOV)"
+],
+"FR2619646960": [
+"TrackVia, Inc",
+"TrackVia Government"
+],
+"FR2619446518": [
+"Moodle US LLC",
+"Moodle for Government"
+],
+"FR2525556241XM": [
+"Vanta",
+"Vanta Government Cloud"
+],
+"FR2514023311": [
+"Trenchant Analytics",
+"AI for Federal Acquisitions (ACQBOT)"
+],
+"FR2617333263": [
+"GovDash",
+"GovDash"
+],
+"FR2618123124": [
+"BlueVoyant Government Services",
+"Supply Chain Command"
+],
+"FR2618651192": [
+"ZeroEyes Inc",
+"ZEF"
+],
+"FR2618738935": [
+"ATX Defense",
+"CMMC Space"
+],
+"FR2620841940": [
+"NinjaOne",
+"NinjaOne for Government – FedRAMP High"
+],
+"FR2621445678": [
+"Halo",
+"Halo"
+],
+"FR2621733550": [
+"Wallarm, Inc.",
+"Wallarm Federal Cloud"
+],
+"FR2122140784A": [
+"Covergent Solutions Inc dba Exiger Government Solutions (EGS)",
+"Exiger Federal Cloud (EFC) - High"
+],
+"FR2616639378": [
+"Veridix, LLC",
+"Advantage eClinical"
+],
+"FR2607537684": [
+"Kovr.ai",
+"Kovr Nova"
+],
+"FR2621751490": [
+"Red Rock Holdings",
+"GetEKKO"
+],
+"FR2616952670": [
+"Verily Health",
+"Verily Pre"
+],
+"FR2621342703": [
+"Corelight",
+"Corelight Open NDR Platform"
+],
+"FR2620043771": [
+"Patlytics, Inc.",
+"Patlytics AI Platform"
+],
+"FR2621650811": [
+"Consus Industries, Inc.",
+"Consus Gateway"
+],
+"FR2620251735": [
+"Ground Control Software Inc.",
+"GroundControl"
+],
+"FR2602662279": [
+"Coretsu Inc.",
+"Coretsu Government Suite"
+],
+"FR2624215150": [
+"TeamViewer",
+"TeamViewer Dex Platform (DEX)"
+],
+"FR2624255314": [
+"Tecsys, Inc.",
+"Elite Enterprise Solutions"
+],
+"FR2623848170": [
+"DailyPay",
+"DailyPay for Government"
+],
+"FR2617664138": [
+"Inteum Company",
+"Minuet"
+],
+"FR2619254906": [
+"Vulcan Technologies",
+"VulcanGov"
+],
+"FR2623840126": [
+"Saviynt",
+"Saviynt High Security Identity Platform"
+],
+"FR2304757473A": [
+"Cisco Systems Inc.",
+"Cisco Security Cloud for Government"
+],
+"FR2620235600": [
+"Anecdotes",
+"Anecdotes"
+],
+"FR2626247309": [
+"Groupize, Inc.",
+"Groupize"
+],
+"FR2220654178": [
+"Tyler Federal, LLC",
+"Tyler Federal Cloud Platform (TFCP)"
+],
+"FR2624455459": [
+"Valid8 Financial",
+"Valid8 Federal"
+],
+"FR2625525331": [
+"Clearview AI, Inc.",
+"Clearview GovCloud"
+],
+"MSO365MTA": [
+"Microsoft",
+"Microsoft 365 Government Community Cloud & Supporting Services"
+],
+"FR2626461720": [
+"Optum Serve",
+"Optum Serve Federal Platform"
+],
+"FR2625055623": [
+"DataRobot",
+"DataRobot for Government"
+],
+"FR2627211780": [
+"Cognition USG, Inc.",
+"Cognition Platform"
+],
+"FR2620739750": [
+"VisibleThread",
+"VisibleThread"
+],
+"FR2622238925": [
+"Judi Health™|Judi Rx™",
+"Judi®"
+],
+"FR2628647241": [
+"Partos Inc.",
+"Partos for Government"
+],
+"FR2628650874": [
+"Pincus Technologies Inc (dba Tarly)",
+"Tarly Cowork"
+],
+"FR2628647233": [
+"Dispel LLC",
+"Dispel Zero Trust Engine (DZTE)"
+],
+"FR2628647238": [
+"Eleven Labs Inc.",
+"ElevenLabs Platform"
+],
+"FR2628647239": [
+"Advent Business Company Inc.",
+"Enablement@"
+],
+"FR2628647242": [
+"Bland AI",
+"Bland"
+],
+"FR2628943629": [
+"International Vending Management Inc. (DBA: IVM)",
+"IVM SmartHub"
+],
+"FR2628943630": [
+"Xfinion Inc.",
+"Continuously Aware Realtime Tracking Network (CARTN)"
+],
+"FR2628943632": [
+"Pryme Infil, Inc.",
+"Pryme Infil"
+],
+"FR2628943633": [
+"Boundera",
+"Boundera SaaS"
+],
+"FR2630447318": [
+"Stoke Space Technologies, Inc.",
+"Boltline"
+],
+"FR2626164349": [
+"Ericsson",
+"Ericsson - NetCloud Federal (NCF)"
+],
+"FR2629068830": [
+"SunStone Secure, LLC",
+"SunStone Artemis Platform"
+],
+"FR2629068832": [
+"Open Access Technology International, Inc.",
+"OATI webFedRAMP™"
+],
+"FR2629068833": [
+"Immuta",
+"Immuta Data Security Platform"
+],
+"FR2628345439": [
+"Stell Engineering",
+"Stell Requirements Management System"
+],
+"FR2417149419": [
+"Commvault Systems, Inc.",
+"Commvault Clumio Data Protection Platform"
+],
+"FR2624779619": [
+"Magenta",
+"Magenta"
+],
+"FR2619944785": [
+"Unison",
+"Bidscale"
+],
+"FR2620331565": [
+"Cableteque Corp.",
+"CabletequeGov"
+],
+"FR2629041584": [
+"Siteimprove Inc",
+"Siteimprove Federal Platform"
+],
+"FR2620071868": [
+"Asato Corporation",
+"asato.ai"
+],
+"FR2629158373": [
+"Halcyon Tech, Inc.",
+"Halcyon"
+],
+"FR2627547824": [
+"CrowdStrike, Inc.",
+"CrowdStrike Falcon Platform IL5 SaaS"
+],
+"FR2630354482": [
+"Dispel LLC",
+"Dispel Zero Trust Engine"
+],
+"FR2630354484": [
+"VisualVault LLC",
+"VisualVault Cloud"
+],
+"FR2630354485": [
+"ComplianceAid INC.",
+"ComplianceAide Government Cloud"
+],
+"FR2630354487": [
+"Globality Inc",
+"Globality Platform"
+],
+"FR2630354491": [
+"Freshworks",
+"Freshworks for Government"
+],
+"FR2630354492": [
+"MaintainX",
+"MaintainX for Government"
+],
+"FR2630354494": [
+"NextgenID",
+"NextgenID"
+],
+"FR2630354495": [
+"Files.com",
+"Files.com"
+],
+"FR2626250438": [
+"Visionlink, Inc.",
+"Visionlink COS2"
+],
+"FR2627740935": [
+"Praxon Labs Inc.",
+"Praxon Arc"
+],
+"FR2631054533": [
+"Portal26, Inc.",
+"Portal26 SaaS Platform (GovCloud)"
+],
+"FR2631054539": [
+"Mycroft Technologies Inc",
+"Mycroft GRC Platform"
+],
+"FR2631054482": [
+"Concourse Tech Inc.",
+"Concourse Platform"
+],
+"FR2631054484": [
+"Anysphere, Inc",
+"Cursor"
+],
+"FR2631054487": [
+"Nastro Technologies, Inc.",
+"BitRip"
+],
+"FR2631154499": [
+"IronWiFi, LLC",
+"IronWiFi Cloud RADIUS and Wi-Fi Authentication Platform"
+],
+"FR2631258122": [
+"Cahill Swift, LLC",
+"Cahill Swift Compliance Management Platform"
+],
+"FR2631258113": [
+"TRM Labs, Inc.",
+"TRM Labs on GovCloud"
+],
+"FR2631258125": [
+"Certivo, Inc.",
+"Certivo Compliance Platform"
+],
+"FR2631258127": [
+"NEXGEN Asset Management",
+"NEXGEN AM"
+],
+"FR2631258132": [
+"Harness Inc.",
+"Harness for Government"
+],
+"FR2631258135": [
+"Specset",
+"Specset Cloud Platform"
+],
+"FR2631654537": [
+"Wisedocs USA Inc.",
+"Wisedocs for Government"
+],
+"FR2631747315": [
+"Sustainment Technologies Inc.",
+"Sustainment"
+],
+"FR2631747321": [
+"Specset",
+"Specset Cloud Platform"
+],
+"FR2631747327": [
+"Geographic Solutions, Inc.",
+"Felipe Medina"
+],
+"FR2632054516": [
+"Neurabridge",
+"Neuramill"
+],
+"FR2632054521": [
+"Leadership Connect, Inc.",
+"Leadership Connect"
+],
+"FR2632054530": [
+"Beam Up US Inc",
+"Beam Notes, Talk, Interpret"
+],
+"FR2632054534": [
+"Thread AI",
+"Lemma"
+],
+"FR2632054491": [
+"OpenClinica",
+"OpenClinica 4 (OC4)"
+],
+"FR2632054495": [
+"JupiterOne, Inc.",
+"JupiterOne"
+],
+"FR2632436493": [
+"Rohirrim, Inc.",
+"Unified Acquisition Platform"
+],
+"FR2632558735": [
+"Ocasio Convergence Holdings LLC",
+"Axiom Convergence Engine (ACE)"
+],
+"FR2632558740": [
+"Cornerstone Information Systems",
+"Upstream Gov"
+],
+"FR2632558748": [
+"Baseten Labs, Inc.",
+"Dedicated Inference"
+],
+"FR2632731472": [
+"Transmittr Inc.",
+"Casco for Government"
+],
+"FR2632755834": [
+"Armada",
+"Armada Platform"
+],
+"FR2633058235": [
+"Emburse, Inc.",
+"Emburse Enterprise"
+],
+"FR2633058240": [
+"Ultra Security, Inc.",
+"Ultra Security Hub and Agentic Security Platform"
+],
+"FR2633053629": [
+"TGuardAI Inc.",
+"TrustGuard AI Compliance Platform"
+],
+"FR2633053633": [
+"Anthropic",
+"Claude"
+],
+"FR2633153272": [
+"Samsara",
+"Connected Operations Cloud"
+],
+"FR2633153276": [
+"Anyreach, Inc.",
+"Anyreach App Software Application"
+],
+"FR2633734917": [
+"Simuhealth Technologies Inc.",
+"Simuhealth"
+],
+"FR2633734906": [
+"Microsoft Azure Goverment Cloud",
+"Benchmark Construction Estimator"
+],
+"FR2633734912": [
+"ConnectSecure",
+"ConnectSecure Vulnerability and Compliance Manager"
+],
+"FR2633734921": [
+"ElvoAI",
+"ElvoAI"
+],
+"FR2633734927": [
+"Meterbox Inc.",
+"Meterbox"
+],
+"FR2633734932": [
+"Skyward IT Solutions",
+"Alira"
+],
+"FR2633841585": [
+"Silkline.ai",
+"Silkline"
+],
+"FR2633957417": [
+"Dayforce",
+"Dayforce HCM, Public Sector"
+],
+"FR2633957422": [
+"Vastian",
+"Vastian (MediaLab by Vastian)"
+],
+"FR2634047811": [
+"86Borders",
+"ConnectAllCare"
+],
+"FR2531865690": [
+"Infinite Convergence Solutions, Inc.",
+"NetSfere Enterprise"
+],
+"F1412165928A": [
+"Everbridge",
+"Critical Event Management GovCloud"
+],
+"FR2634357692": [
+"Progressive Expert Consulting",
+"Collaborative Learning Environment"
+],
+"FR2634659083": [
+"NavigatorCRE",
+"NavigatorCRE"
+],
+"FR2634659087": [
+"Signifi Solutions Inc.",
+"SignifiVISION"
+],
+"FR2634659091": [
+"Tactical Takedown LLC",
+"TNT Business Resilience Platform"
+],
+"FR2635930425": [
+"CodeSignal, Inc.",
+"CodeSignal"
+],
+"FR2635930482": [
+"VisualVault LLC",
+"VisualVault Cloud"
+],
+"FR2700137029": [
+"HealthEdge Software, Inc.",
+"HealthEdge Integrated Solution Suite"
+],
+"FR2700754078": [
+"CloudFit Software, LLC",
+"CloudFit Federal Platform"
+],
+"FR2701247925": [
+"Litmas, Inc.",
+"Litmas AI"
+],
+"FR2701457585": [
+"PDQ",
+"PDQ for Government"
+],
+"FR2701557049": [
+"Sixtyfourai",
+"Sixtyfour Identity Intelligence Platform"
+],
+"FR2701557054": [
+"Aequitas Cyber Labs",
+"KineticCode"
+],
+"FR2702257111": [
+"Veoci Inc.",
+"Veoci"
+],
+"FR2702257117": [
+"ioMoVo Corp.",
+"ioMoVo for Government"
+],
+"FR2702851992": [
+"AccessAgility LLC",
+"Optifi"
+],
+"FR2702852025": [
+"GitHub",
+"GitHub Enterprise Cloud with Data Residency"
+],
+"FR2703160230": [
+"Teradata",
+"Teradata Cloud"
+],
+"FR2703160244": [
+"Black Duck",
+"Polaris"
+],
+"FR2703259379": [
+"Business Software, Inc.",
+"BSI Government Cloud"
+],
+"FR2703460992": [
+"PowerTrain, Inc.",
+"PowerTrain Government Enclave Azure"
+],
+"FR2703460998": [
+"Legora",
+"Legora"
+],
+"FR2704160168": [
+"Abbott Diabetes Care Inc.",
+"LibreView"
+],
+"FR2704160183": [
+"Juume AI, Inc.",
+"CapraOne"
+],
+"FR2704160192": [
+"Civic Group Inc.",
+"Civic Revere"
+],
+"FR2704160203": [
+"Hamming.ai",
+"Hamming"
+],
+"FR2704160211": [
+"Knowtex Inc.",
+"Knowtex"
+],
+"FR2704160221": [
+"Agentic Earth, Inc.",
+"Agentic Earth"
+],
+"FR2704160231": [
+"Averisys Analytics",
+"Averisys AI Data Analytics Platform"
+],
+"FR2704735972": [
+"GroveWare Technologies, Inc",
+"MobiTask and eXFORMA for Government"
+],
+"FR2704735996": [
+"Danti AI, Inc.",
+"Danti"
+],
+"FR2704736009": [
+"New Relic",
+"New Relic for FedRAMP Class D (High)"
+],
+"FR2704736027": [
+"Ping Identity",
+"Ping Government Identity Cloud"
+],
+"FR2704861246": [
+"Delinea",
+"Delinea Platform"
+],
+"FR2704958428": [
+"Oxalis Solutions LLC",
+"YARDOS US Government"
+],
+"FR2704958443": [
+"Zendesk, Inc.",
+"Zendesk for Government"
+],
+"FR2705259993": [
+"Arcturel",
+"Arcturel"
+],
+"FR2705365369": [
+"Cato Networks",
+"Cato Networks SASE – Commercial"
+],
+"FR2705661894": [
+"Optum",
+"Stratus Imaging Solutions"
+],
+"FR2705661910": [
+"NPC Labs, Inc.",
+"B3IQ"
+],
+"FR2705956899": [
+"Lumen Technologies Government Solutions, Inc.",
+"StratGov Digital"
+],
+"FR2706257938": [
+"RenderDraw Inc.",
+"RenderDraw Federal Bid Review"
+],
+"FR2706654513": [
+"ClearTriage",
+"ClearTriage For Government"
+],
+"FR2706654524": [
+"Domu Technology, Inc.",
+"Domu Platform"
+],
+"FR2706654534": [
+"Sprinto, Inc",
+"Sprinto"
+],
+"FR2706654586": [
+"Kentro",
+"Merlynn Cognitive Digital Twins"
+],
+"FR2706654615": [
+"ZuluCare LLC",
+"ZuluFED Cloud Platform"
+],
+"FR2706858898": [
+"Collector Systems",
+"CSGOV"
+],
+"FR2707358087": [
+"UberEther",
+"Onboard.id"
+],
+"FR2707358097": [
+"AIVONS, Inc.",
+"Govern360"
+],
+"FR2707358106": [
+"Eudia",
+"EudiaGov"
+],
+"FR2707358115": [
+"Cimplifi, LLC",
+"Cimplifi Government"
+],
+"FR2707460359": [
+"Maven AGI, Inc.",
+"Maven AGI Conversational and Agentic AI Platform"
+],
+"FR2707460367": [
+"DAIS INC (DBA Regroup)",
+"Regroup Mass Notification"
+],
+"FR2707460387": [
+"EarthSoft, Inc.",
+"EQuIS Online"
+],
+"FR2707460394": [
+"Pynecone, Inc. (Reflex)",
+"Reflex Cloud Platform"
+],
+"FR2707651312": [
+"Hyperview Inc.",
+"Hyperview DCIM"
+]
+}
+}

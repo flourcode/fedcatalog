@@ -101,7 +101,7 @@ def load():
                 p['record_status'] = p['status']; p['record_status_event'] = x['to_status']
                 p['status_code'], p['status_label'], p['status'] = code, label, display
             if code == 'authorized' and not p.get('auth_date'): p['auth_date'] = x['transition_date'][:10]
-        elif code != 'delisted' and x['transition_date'][:10] >= (datetime.date.today() - datetime.timedelta(days=365)).isoformat():
+        elif code != 'delisted' and x.get('csp') and x.get('cso') and x['transition_date'][:10] >= (datetime.date.today() - datetime.timedelta(days=365)).isoformat():
             # Offering known only from the changelog (e.g. Initial Implementation listings): a light record.
             vk = vendor_key(x['csp'])
             products.append(dict(id=pid, vendor=x['csp'], vendor_key=vk, vendor_slug=slugify(vk), name=x['cso'], status=display, status_code=code, status_label=label, impact='',
@@ -524,21 +524,52 @@ def page_home(db):
     og = og_home(db)
     return layout(db, path='/', og_image=og, title='FedCatalog | Federal Software in One Place', description='Search federal software across FedRAMP, DoD, OneGov, GSA, SEWP and cloud marketplaces. Find authorization details, vendors and government buying paths in one place.', body=body, jsonld=ld)
 
+_names = None
+def change_names():
+    """FedRAMP ID -> (vendor, offering). FedRAMP's status changelog stopped carrying names in late 2026 and now has only the ID, so names
+    come from, in order: the daily record (snapshot.js), FedRAMP's package file (fedramp-20x.json), and changelog_names.json (the names
+    the changelog carried while it had them). An ID none of them knows has no name, and is left off the site rather than guessed."""
+    global _names
+    if _names is None:
+        _names = {}
+        try: _names.update({k: tuple(v) for k, v in json.load(open(os.path.join(DATA, 'changelog_names.json')))['names'].items() if len(v) == 2 and v[0] and v[1]})
+        except Exception: pass
+        try:
+            raw20 = json.load(open(os.path.join(DATA, 'fedramp-20x.json')))
+            for x in (raw20['data']['frc-cso-pkg'] if 'data' in raw20 else raw20.get('frc-cso-pkg', [])):
+                si = x.get('serviceIdentification') if isinstance(x, dict) else None
+                if not isinstance(si, dict): continue
+                pid = si.get('fedRampPackageId') or x.get('ZD_frid_retro'); v, n = si.get('providerName'), si.get('serviceName')
+                if all(isinstance(t, str) and t.strip() for t in (pid, v, n)): _names[pid.strip()] = (v.strip(), n.strip())
+        except Exception: pass
+        try:
+            raw = open(os.path.join(DATA, 'snapshot.js')).read()
+            for p in json.loads(raw[raw.index('=') + 1:].rstrip().rstrip(';'))['products']:
+                if p.get('v') and p.get('n'): _names[p['id']] = (p['v'], p['n'])
+        except Exception: pass
+    return _names
+def name_changes(rows):
+    """Fill in vendor ('csp') and offering ('cso') on changelog rows that lack them. Rows that still have no name keep empty strings."""
+    names = change_names()
+    for x in rows:
+        if not isinstance(x, dict): continue
+        v, n = names.get(x.get('product_id') or '', ('', ''))
+        x['csp'] = x.get('csp') or v; x['cso'] = x.get('cso') or n
+    return [x for x in rows if isinstance(x, dict)]
 _all_changes = None
 def load_changes_all():
+    """Every changelog row, named where a name is known. Used for the status overlay, which only needs the ID."""
     global _all_changes
     if _all_changes is None:
-        try: _all_changes = json.load(open(os.path.join(DATA, 'changelog.json')))['data']['certprocessstatuschangelog']
+        try: _all_changes = name_changes(json.load(open(os.path.join(DATA, 'changelog.json')))['data']['certprocessstatuschangelog'])
         except Exception: _all_changes = []
     return _all_changes
 _changes = None
 def load_changes():
+    """Changelog rows to show (New page, feed, product timelines), newest first. Rows with no known name are left out."""
     global _changes
     if _changes is None:
-        try:
-            raw = json.load(open(os.path.join(DATA, 'changelog.json')))['data']['certprocessstatuschangelog']
-            _changes = sorted([x for x in raw if x.get('transition_date') and x['transition_date'][:10] <= TODAY], key=lambda x: x['transition_date'], reverse=True)
-        except Exception: _changes = []
+        _changes = sorted([x for x in load_changes_all() if x.get('transition_date') and x['transition_date'][:10] <= TODAY and x['csp'] and x['cso']], key=lambda x: x['transition_date'], reverse=True)
     return _changes
 def change_row(db, x):
     p = db['by_id'].get(x['product_id'])

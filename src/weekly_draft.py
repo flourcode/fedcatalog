@@ -24,7 +24,7 @@ def load_changelog(refresh):
     if refresh:
         try: open(path, 'wb').write(urllib.request.urlopen(CHANGELOG_SRC, timeout=60).read()); print('changelog refreshed')
         except Exception as e: print('changelog refresh skipped:', e)
-    return json.load(open(path))['data']['certprocessstatuschangelog']
+    return [x for x in B.name_changes(json.load(open(path))['data']['certprocessstatuschangelog']) if x['csp'] and x['cso']]   # FedRAMP's file no longer names the offering; see build.change_names
 
 def status_words(s):
     """FedRAMP's changelog uses older labels; show the current terminology."""
