@@ -58,6 +58,18 @@ FedRAMP ID. `build.py` crashed on that (`KeyError: 'csp'`) and the nightly job f
 changelog, plus any that `src/refresh_names.py` fetches each night from FedRAMP's `products/<ID>.json` files). An ID with no name anywhere
 is left off the New page, the feed and the catalog until one appears. Nothing in the build reads `x['csp']` from the raw file any more.
 
+## Refreshed data is saved nightly (since Dec 17, 2026)
+The commit step used to restore all of `src/` from the repo before committing, which threw away each night's refreshed data: `src/data`
+stayed at the September upload, and a night when FedRAMP was unreachable would have rebuilt the site from that. The job now saves five
+machine-fetched files with each commit: `snapshot.js`, `changelog.json`, `fedramp-20x.json`, `changelog_names.json`, `dod_il.json`. It
+saves them only after the build and link check pass. Hand-kept files (`onegov.json`, `crosswalk.json`, the `*_sites.json` files,
+`marketplace_listings.json`) are never written by the job. The two `.prev.json` files are scratch copies and are not saved.
+
+## New DoD listings in the newsletter draft cover 7 days
+Each night the DoD refresh dates any row it has not seen before (`first_seen` in `dod_il.json`, set by `stamp_first_seen()` in
+`build_snapshot.py`). The draft lists rows first seen in the last 7 days (`DOD_NEW_DAYS` at the top of `weekly_draft.py`), whatever
+`--days` is. Rows already on the list when dating began carry an empty date and are never called new.
+
 ## Other generated outputs
 `feed.xml` — RSS of the last 60 FedRAMP status changes (linked from every page's
 head and the New page). `sitemap.xml` is an index of four sitemaps. The 20x page

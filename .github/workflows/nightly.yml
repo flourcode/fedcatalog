@@ -1,8 +1,8 @@
 name: Nightly rebuild from public sources
 
 # Rebuilds the whole site from FedRAMP, the DoD Cyber Exchange and GSA every night,
-# verifies it, and commits it. Amplify redeploys on the commit. If a source can't be
-# read, the previous good data is kept and the build continues. If page generation
+# verifies it, and commits it along with the refreshed source data. Amplify redeploys on the
+# commit. If a source can't be read, last night's data is kept and the build continues. If page generation
 # or verification fails, nothing is committed and GitHub emails the repo owner.
 
 on:
@@ -76,9 +76,16 @@ jobs:
         run: |
           git config user.name "fedcatalog-bot"
           git config user.email "fedcatalog-bot@users.noreply.github.com"
-          # If anything was pushed to the repo while this ran, keep those source edits.
+          # Tonight's refreshed source data is saved with the site, so "last good copy" means last night's, not the day the repo was
+          # uploaded. Only the machine-fetched files are saved; a file whose download failed is still the committed copy, so saving it changes nothing.
+          mkdir -p /tmp/keep
+          for f in snapshot.js changelog.json fedramp-20x.json changelog_names.json dod_il.json; do
+            if [ -s "src/data/$f" ]; then cp "src/data/$f" /tmp/keep/; fi
+          done
+          # If anything was pushed to the repo while this ran, keep those source edits (code, templates and the hand-kept data files).
           git fetch origin main
           git checkout origin/main -- src .github README.md HANDOFF.md 2>/dev/null || true
+          cp /tmp/keep/* src/data/ 2>/dev/null || true
           git add -A
           if git diff --cached --quiet; then echo "No changes tonight."; exit 0; fi
           git commit -m "Nightly rebuild $(date -u +%Y-%m-%d)"

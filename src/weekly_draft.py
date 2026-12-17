@@ -16,6 +16,7 @@ import build as B
 
 ROOT = B.ROOT; DATA = B.DATA; ORIGIN = B.ORIGIN
 CHANGELOG_SRC = 'https://raw.githubusercontent.com/FedRAMP/marketplace-fedramp-gov-data/main/fedramp-status-changelog.json'
+DOD_NEW_DAYS = 7      # how far back the "new on the DoD Cyber Exchange list" lines look, whatever --days is
 AI_RE = re.compile(r'(?<![.\w])(ai|artificial intelligence|gen(erative)? ?ai|llm|claude|chatgpt|gpt|gemini|copilot|agentic|machine learning)\b', re.I)
 CYBER_RE = re.compile(r'\b(secur|cyber|threat|zero trust|identity|vulnerab|siem|endpoint|firewall)\w*', re.I)
 
@@ -97,9 +98,10 @@ def main():
     if os.path.exists(prev):
         seen = {a['title'] for a in json.load(open(prev))['agreements']}; og_new = [a for a in db['onegov']['agreements'] if a['title'] not in seen]
     dod_expiring = sorted([r for r in db['dod']['rows'] if r.get('expires') and r['status'].startswith('Provisional') and today.isoformat() <= r['expires'] <= soon.isoformat()], key=lambda r: r['expires'])
-    dod_new = []; prevd = os.path.join(DATA, 'dod_il.prev.json')
-    if os.path.exists(prevd):
-        seen = {(r['provider'], r['cso']) for r in json.load(open(prevd))['rows']}; dod_new = [r for r in db['dod']['rows'] if (r['provider'], r['cso']) not in seen]
+    # New DoD listings: rows first seen in the last DOD_NEW_DAYS days. The nightly refresh dates each row (build_snapshot.stamp_first_seen);
+    # rows from before dating began carry '' and are never called new.
+    dod_since = (today - datetime.timedelta(days=DOD_NEW_DAYS)).isoformat()
+    dod_new = [r for r in db['dod']['rows'] if (r.get('first_seen') or '') >= dod_since]
 
     # ---- editorial selection
     watching = sorted(inproc, key=lambda x: vendor_weight(x) + (15 if is_ai(x) else 0), reverse=True)[:8]

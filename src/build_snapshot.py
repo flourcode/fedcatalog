@@ -70,6 +70,17 @@ def enrich(snap):
     snap['onegov'] = {'source': onegov['source'], 'checked': onegov['checked'], 'agreements': onegov['agreements']}
     return snap
 
+def stamp_first_seen(rows, prev, today):
+    """Carry each DoD row's first-seen date forward and date the rows that are new tonight, so the newsletter can say what appeared in
+    the last week. `prev` is last night's dod_il.json. The first night this runs, the old file has no dates, so every row is marked
+    '' (seen before tracking began) rather than called new."""
+    tracked = 'tracking_since' in prev
+    seen = {(r['provider'], r['cso']): r.get('first_seen', '') for r in prev.get('rows', [])}
+    for r in rows:
+        k = (r['provider'], r['cso'])
+        r['first_seen'] = seen[k] if k in seen else (today if tracked else '')
+    return prev.get('tracking_since') or today
+
 def refresh_sources():
     """Best-effort: re-parse the DoD CSO table from public.cyber.mil. If the page
     layout changes and nothing parses, the previous data/dod_il.json is kept."""
@@ -92,7 +103,10 @@ def refresh_sources():
             rows.append({'provider': cells[0], 'cso': cells[1], 'il': lvl, 'baseline': base, 'models': [s.strip() for s in cells[3].split(';')], 'status': cells[4],
                          'expires': f'{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}' if m else None, 'expires_text': cells[5]})
         if len(rows) >= 40:
-            json.dump({'source': 'https://public.cyber.mil/dccs/cso/', 'fetched': datetime.date.today().isoformat(), 'rows': rows}, open(os.path.join(here, 'data', 'dod_il.json'), 'w'), indent=1)
+            try: prev_dod = json.load(open(os.path.join(here, 'data', 'dod_il.json')))
+            except Exception: prev_dod = {}
+            since = stamp_first_seen(rows, prev_dod, datetime.date.today().isoformat())
+            json.dump({'source': 'https://public.cyber.mil/dccs/cso/', 'fetched': datetime.date.today().isoformat(), 'tracking_since': since, 'rows': rows}, open(os.path.join(here, 'data', 'dod_il.json'), 'w'), indent=1)
             print('DoD IL refreshed:', len(rows), 'rows')
         else:
             print('DoD IL: page parsed', len(rows), 'rows; keeping previous file')
