@@ -41,7 +41,7 @@
 - 2026-12-07 · Kentro — Merlynn Cognitive Digital Twins · — → Initial Implementation · https://fedcatalog.com/software/merlynn-cognitive-digital-twins/
 - 2026-12-07 · ClassLink, Inc. — ClassLink LaunchPad · — → Initial Implementation · https://fedcatalog.com/software/classlink-launchpad/
 - 2026-12-07 · Sprinto, Inc — Sprinto · — → Initial Implementation · https://fedcatalog.com/software/sprinto/
-- 2026-12-07 · Domu Technology, Inc. — Domu Platform · — → Initial Implementation · https://fedcatalog.com/software/domu-platform/
+- 2026-12-07 · Domu Technology, Inc. — Domu for Government · — → Initial Implementation · https://fedcatalog.com/software/domu-for-government/
 - 2026-12-07 · ClearTriage — ClearTriage For Government · — → Initial Implementation · https://fedcatalog.com/software/cleartriage-for-government/
 - 2026-12-07 · LexisNexis Risk Solutions — LexisNexis Risk Enterprise Platform · Moderate · FedRAMP In Process → FedRAMP Authorized · https://fedcatalog.com/software/lexisnexis-risk-enterprise-platform/
 - 2026-12-07 · PSI Services LLC — Gov Secure Cloud · Moderate · FedRAMP Ready → FedRAMP In Process · https://fedcatalog.com/software/gov-secure-cloud/
