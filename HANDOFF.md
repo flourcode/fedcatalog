@@ -70,6 +70,11 @@ Each night the DoD refresh dates any row it has not seen before (`first_seen` in
 `build_snapshot.py`). The draft lists rows first seen in the last 7 days (`DOD_NEW_DAYS` at the top of `weekly_draft.py`), whatever
 `--days` is. Rows already on the list when dating began carry an empty date and are never called new.
 
+## The data file for QuotaBird
+`build.py` (`quotabird_file()`) writes `data/quotabird.js` every night: authorized offerings, which agencies authorized them, what each
+runs on, and current OneGov agreements. QuotaBird's market page loads it with a script tag to show where a product is cleared to run.
+It is read by another site, so don't rename the file or its fields (`built`, `p`, `a`, `og`) without changing QuotaBird to match.
+
 ## Other generated outputs
 `feed.xml` — RSS of the last 60 FedRAMP status changes (linked from every page's
 head and the New page). `sitemap.xml` is an index of four sitemaps. The 20x page

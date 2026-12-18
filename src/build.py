@@ -959,6 +959,22 @@ def og_product(db, p, v):
     d.text((CX + 28, CY + 392), 'Source: FedRAMP Marketplace · refreshed daily', font=fr(11), fill=c['SEC'])
     return _og_save(img, f'product-{p["slug"]}.png')
 
+def quotabird_file(db):
+    """window.FC_QB = {built, p: [[offering, vendor, vendor slug, offering slug, clouds it runs on, FedRAMP ID]], a: {agency slug:
+    {n: name, d: parent agency slug or '', p: [indexes into p]}}, og: {vendor slug: [agreement, ...]}}. Authorized offerings only;
+    an agency's list is FedRAMP's authorization and reuse records for it. 'Runs on' is the FedRAMP relationship or a platform named in the title."""
+    prods = [p for p in db['products'] if p['status_code'] == 'authorized']
+    idx = {p['id']: i for i, p in enumerate(prods)}
+    P = [[p['name'], p['vendor_key'], p['vendor_slug'], p['slug'], ' '.join(p['families']), p['id']] for p in prods]
+    A = {a['slug']: dict(n=a['name'], d=(slugify(a['parent']) if a['sub'] else ''), p=sorted(idx[p['id']] for p in a['products'] if p['id'] in idx)) for a in db['agencies']}
+    A = {k: v for k, v in A.items() if v['p']}
+    OG = defaultdict(list)
+    for g in db['onegov']['agreements']:
+        if g.get('vendor_slug') and (not g.get('expires') or g['expires'] >= TODAY):
+            OG[g['vendor_slug']].append(dict(v=g['vendor'], t=g['title'], d=g.get('discount', ''), e=g.get('expires', ''), i=g.get('includes', '')))
+    out = dict(built=TODAY, record=(db['meta'].get('last_change') or '')[:10], source='https://fedcatalog.com/methodology/', p=P, a=A, og=OG)
+    return '/* FedCatalog data for QuotaBird. Rebuilt nightly from the FedRAMP Marketplace and GSA OneGov. An authorization record is not a purchase. */\nwindow.FC_QB = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n'
+
 # ------------------------------------------------------------------ assets
 def write(path, content):
     full = os.path.join(DIST, path.lstrip('/'))
@@ -1280,6 +1296,9 @@ def build():
     for name, lst in buckets.items():
         write(f'sitemap-{name}.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{ORIGIN}{u}</loc><lastmod>{lastmod}</lastmod></url>\n' for u in lst) + '</urlset>\n')
     write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <sitemap><loc>{ORIGIN}/sitemap-{name}.xml</loc><lastmod>{lastmod}</lastmod></sitemap>\n' for name in buckets) + '</sitemapindex>\n')
+    # Data file for QuotaBird (quotabird.com, Mark's other site): which agencies have authorized which offerings, what each runs on,
+    # and current OneGov agreements. A script that sets one variable, so a page on another site can load it with a <script> tag.
+    write('data/quotabird.js', quotabird_file(db))
     write('robots.txt', f'User-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /*?\n\nSitemap: {ORIGIN}/sitemap.xml\n')
     write('CNAME', 'fedcatalog.com\n')
     print('built', len(urls), 'indexable pages into', DIST)
