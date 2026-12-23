@@ -1,0 +1,40 @@
+# Full changelog · 2026-12-09 to 2026-12-23
+
+- 2026-12-18 · Ubiety Technologies, Inc. — SignalWise · — → Initial Implementation · https://fedcatalog.com/software/signalwise/
+- 2026-12-18 · ATX Defense — CMMC Space · Moderate · FedRAMP In Process → FedRAMP Authorized · https://fedcatalog.com/software/cmmc-space/
+- 2026-12-18 · TeamViewer — TeamViewer DEX Platform · Moderate · FedRAMP In Process → FedRAMP Authorized · https://fedcatalog.com/software/teamviewer-dex-platform/
+- 2026-12-18 · Pincus Technologies Inc — Tarly Cowork · FedRAMP In Process → FedRAMP Authorized · https://fedcatalog.com/software/tarly-cowork/
+- 2026-12-17 · Hyperview Inc. — Hyperview DCIM · — → Initial Implementation · https://fedcatalog.com/software/hyperview-dcim/
+- 2026-12-17 · Verify Swiftly LLC — Trust Swiftly for Government · — → Initial Implementation · https://fedcatalog.com/software/trust-swiftly-for-government/
+- 2026-12-17 · Moody’s Analytics Inc. — Moody’s for Government · FedRAMP In Process → FedRAMP Authorized · https://fedcatalog.com/software/moody-s-for-government/
+- 2026-12-16 · Ardoq Inc — Ardoq · FedRAMP In Process → FedRAMP Authorized · https://fedcatalog.com/software/ardoq/
+- 2026-12-15 · Pluto Security Inc. — Pluto AI Workspace Security Platform · — → Initial Implementation · https://fedcatalog.com/software/pluto-ai-workspace-security-platform/
+- 2026-12-15 · Pynecone, Inc. (Reflex) — Reflex Cloud Platform · — → Initial Implementation · https://fedcatalog.com/software/reflex-cloud-platform/
+- 2026-12-15 · EarthSoft, Inc. — EQuIS Online · — → Initial Implementation · https://fedcatalog.com/software/equis-online/
+- 2026-12-15 · Medeloop — Medeloop Analytics · — → Initial Implementation · https://fedcatalog.com/software/medeloop-analytics/
+- 2026-12-15 · DAIS INC (DBA Regroup) — Regroup Mass Notification · — → Initial Implementation · https://fedcatalog.com/software/regroup-mass-notification/
+- 2026-12-15 · Maven AGI, Inc. — Maven AGI Conversational and Agentic AI Platform · — → Initial Implementation · https://fedcatalog.com/software/maven-agi-conversational-and-agentic-ai-platform/
+- 2026-12-15 · Everbridge — Critical Event Management - GovCloud · High · FedRAMP In Process → FedRAMP Authorized · https://fedcatalog.com/software/critical-event-management-govcloud/
+- 2026-12-15 · MaintainX — MaintainX for Government · FedRAMP In Process → FedRAMP Authorized · https://fedcatalog.com/software/maintainx-for-government/
+- 2026-12-14 · Cimplifi, LLC — Cimplifi Government · — → Initial Implementation · https://fedcatalog.com/software/cimplifi-government/
+- 2026-12-14 · Eudia — EudiaGov · — → Initial Implementation · https://fedcatalog.com/software/eudiagov/
+- 2026-12-14 · AIVONS, Inc. — Govern360 · — → Initial Implementation · https://fedcatalog.com/software/govern360/
+- 2026-12-14 · UberEther — Onboard.id · — → Initial Implementation · https://fedcatalog.com/software/onboard-id/
+- 2026-12-14 · Everfox — Everfox ULTRA · Moderate · FedRAMP Ready → No Status Found · https://fedcatalog.com/software/everfox-ultra/
+- 2026-12-14 · Baseten Labs, Inc. — Baseten Inference Platform · FedRAMP In Process → FedRAMP Authorized · https://fedcatalog.com/software/baseten-inference-platform/
+- 2026-12-14 · MyEvaluations.com Inc. — MyEvaluations · FedRAMP In Process → FedRAMP Authorized · https://fedcatalog.com/software/myevaluations/
+- 2026-12-11 · BlackOhm — Omega Platform · Moderate · FedRAMP In Process → FedRAMP In Process · https://fedcatalog.com/software/omega-platform/
+- 2026-12-10 · Deque Systems, Inc. — Deque Axe Cloud Platform · — → Initial Implementation · https://fedcatalog.com/software/deque-axe-cloud-platform/
+- 2026-12-10 · Ramp — Ramp for Government (RampGov) · Moderate · Initial Implementation → FedRAMP Authorized · https://fedcatalog.com/software/ramp-for-government-rampgov/
+- 2026-12-10 · Tenable — Tenable Cloud Security for US Government - Ermetic · — → FedRAMP In Process · https://fedcatalog.com/software/tenable-tenable-cloud-security-for-us-government-ermetic-fr2215045786a/
+- 2026-12-10 · Tenable Public Sector — Tenable Government Solutions · — → FedRAMP In Process · https://fedcatalog.com/software/tenable-public-sector-tenable-government-solutions-fr1814276801a/
+- 2026-12-10 · Moody’s Analytics Inc. — Moody’s for Government · Initial Implementation → FedRAMP In Process · https://fedcatalog.com/software/moody-s-for-government/
+- 2026-12-09 · Daylight Vision, Inc. — Cyfer for Government · — → Initial Implementation · https://fedcatalog.com/software/cyfer-for-government/
+- 2026-12-09 · Fortra, LLC — Fortra Mission Forge · — → Initial Implementation · https://fedcatalog.com/software/fortra-mission-forge/
+- 2026-12-09 · Collector Systems — CSGOV · — → Initial Implementation · https://fedcatalog.com/software/csgov/
+- 2026-12-09 · Possibilitas LLC — FamiliaLista · — → Initial Implementation · https://fedcatalog.com/software/familialista/
+- 2026-12-09 · Sand Solutions Limited Co. — Sand Solutions Government Cloud (SGC2) · Initial Implementation → FedRAMP In Process · https://fedcatalog.com/software/sand-solutions-government-cloud-sgc2/
+- 2026-12-09 · Booz Allen Hamilton — Supply Chain Master Catalog (SCMC) Government Cloud Solution · LI-SaaS · FedRAMP Authorized → No Status Found · https://fedcatalog.com/software/supply-chain-master-catalog-scmc-government-cloud-solution/
+- 2026-12-09 · Cognitus, an IBM Company — LambdaX Contract Lifecycle Management (CLM) for Government · Moderate · No Status Found → FedRAMP Ready · https://fedcatalog.com/software/lambdax-contract-lifecycle-management-clm-for-government/
+- 2026-12-09 · Caldera AI Inc. — Mesa · FedRAMP In Process → FedRAMP Authorized · https://fedcatalog.com/software/mesa/
+- 2026-12-09 · Ardoq Inc — Ardoq · Initial Implementation → FedRAMP In Process · https://fedcatalog.com/software/ardoq/

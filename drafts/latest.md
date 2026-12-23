@@ -1,7 +1,7 @@
-SUBJECT: Federal software changes worth knowing — Dec 22
-PREVIEW: 12 new FedRAMP authorizations, 1 delisting, and OneGov agreements nearing expiration.
+SUBJECT: Federal software changes worth knowing — Dec 29
+PREVIEW: 11 new FedRAMP authorizations, 1 delisting, and OneGov agreements nearing expiration.
 
-A fair amount moved this week. 12 offerings reached FedRAMP Authorized, one familiar product dropped off the current list, and three OneGov agreements are coming up on their published expiration date. Here are the things I thought were worth knowing.
+A fair amount moved this week. 11 offerings reached FedRAMP Authorized, one familiar product dropped off the current list, and three OneGov agreements are coming up on their published expiration date. Here are the things I thought were worth knowing.
 
 ## The short version
 - **Critical Event Management - GovCloud** from Everbridge reached FedRAMP Authorized at the High impact level (previously In Process). [View →](https://fedcatalog.com/software/critical-event-management-govcloud/)
@@ -43,7 +43,7 @@ FedRAMP · Authorized Dec 14, 2026 · Previously In Process · [View in FedCatal
 **Ramp — Ramp for Government (RampGov)**  
 FedRAMP Moderate · Authorized Dec 10, 2026 · Previously Initial Implementation · [View in FedCatalog →](https://fedcatalog.com/software/ramp-for-government-rampgov/)
 
-…and 2 more on the [New page](https://fedcatalog.com/new/).
+…and 1 more on the [New page](https://fedcatalog.com/new/).
 
 ## Worth watching
 A few names entered or moved further into the FedRAMP process this week. None of these is authorized yet.
@@ -99,11 +99,11 @@ AI is showing up at more than one point in the federal software lifecycle at onc
 ## Also this week
 Everything else that moved in the FedRAMP data, so nobody is left out:
 
-Also authorized: Mesa (Caldera AI Inc.), CLEAR1 Gov (Alclear Healthcare LLC (d/b/a CLEAR)).  
+Also authorized: Mesa (Caldera AI Inc.).  
 Also entered In Process: Sand Solutions Government Cloud (SGC2) (Sand Solutions Limited Co.).  
 Also reached FedRAMP Ready: LambdaX Contract Lifecycle Management (CLM) for Government (Cognitus, an IBM Company).  
 Also entered Initial Implementation: Reflex Cloud Platform (Pynecone, Inc. (Reflex)), EQuIS Online (EarthSoft, Inc.), Medeloop Analytics (Medeloop), Regroup Mass Notification (DAIS INC (DBA Regroup)), Cimplifi Government (Cimplifi, LLC), EudiaGov (Eudia), Govern360 (AIVONS, Inc.), Deque Axe Cloud Platform (Deque Systems, Inc.), Cyfer for Government (Daylight Vision, Inc.), Fortra Mission Forge (Fortra, LLC), CSGOV (Collector Systems), FamiliaLista (Possibilitas LLC).  
-Other status changes: Everfox ULTRA (FedRAMP Ready → No Status Found (Delisted)), Omega Platform (Agency Authorization In Process → FedRAMP In Process), Federal ZenGRC (FedRAMP Ready → No Status Found (Delisted)).  
+Other status changes: Everfox ULTRA (FedRAMP Ready → No Status Found (Delisted)), Omega Platform (Agency Authorization In Process → FedRAMP In Process).  
 
 *FedRAMP’s public data can trail a vendor’s announcement by a few days; anything that lands after this issue will be in the next one.*
 
