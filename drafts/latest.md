@@ -1,20 +1,16 @@
 SUBJECT: Federal software changes worth knowing — Dec 29
-PREVIEW: 11 new FedRAMP authorizations, 1 delisting, and OneGov agreements nearing expiration.
+PREVIEW: 10 new FedRAMP authorizations, and OneGov agreements nearing expiration.
 
-A fair amount moved this week. 11 offerings reached FedRAMP Authorized, one familiar product dropped off the current list, and three OneGov agreements are coming up on their published expiration date. Here are the things I thought were worth knowing.
+A fair amount moved this week. Ten offerings reached FedRAMP Authorized, and three OneGov agreements are coming up on their published expiration date. Here are the things I thought were worth knowing.
 
 ## The short version
 - **Critical Event Management - GovCloud** from Everbridge reached FedRAMP Authorized at the High impact level (previously In Process). [View →](https://fedcatalog.com/software/critical-event-management-govcloud/)
 - **CMMC Space** from ATX Defense reached FedRAMP Authorized at the Moderate impact level (previously In Process). [View →](https://fedcatalog.com/software/cmmc-space/)
-- **1 offering** previously shown as Authorized now appear as No Status Found in the current FedRAMP data, including Supply Chain Master Catalog (SCMC) Government Cloud Solution. That happens for several reasons; treat it as a prompt to check the record, not an explanation. [View →](https://fedcatalog.com/new/)
 - **3 OneGov agreements** (Google, Google and Docusign) currently show an expiration date within 60 days. That is the date GSA publishes, not necessarily the end of the offer; anyone relying on one should check the agreement. [View →](https://fedcatalog.com/onegov/)
 - **Tenable Government Solutions** from Tenable Public Sector entered FedRAMP In Process. Not authorized yet, but on the path. [View →](https://fedcatalog.com/software/tenable-public-sector-tenable-government-solutions-fr1814276801a/)
 
 ## Newly authorized
 Per FedRAMP’s status changelog. FedRAMP’s daily data record can trail the changelog by a week or two; each FedCatalog page shows both when they differ.
-
-**Everbridge — Critical Event Management - GovCloud**  
-FedRAMP High · Authorized Dec 15, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/critical-event-management-govcloud/)
 
 **ATX Defense — CMMC Space**  
 FedRAMP Moderate · Authorized Dec 18, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/cmmc-space/)
@@ -31,6 +27,9 @@ FedRAMP · Authorized Dec 17, 2026 · Previously In Process · [View in FedCatal
 **Ardoq Inc — Ardoq**  
 FedRAMP · Authorized Dec 16, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/ardoq/)
 
+**Everbridge — Critical Event Management - GovCloud**  
+FedRAMP High · Authorized Dec 15, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/critical-event-management-govcloud/)
+
 **MaintainX — MaintainX for Government**  
 FedRAMP · Authorized Dec 15, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/maintainx-for-government/)
 
@@ -42,8 +41,6 @@ FedRAMP · Authorized Dec 14, 2026 · Previously In Process · [View in FedCatal
 
 **Ramp — Ramp for Government (RampGov)**  
 FedRAMP Moderate · Authorized Dec 10, 2026 · Previously Initial Implementation · [View in FedCatalog →](https://fedcatalog.com/software/ramp-for-government-rampgov/)
-
-…and 1 more on the [New page](https://fedcatalog.com/new/).
 
 ## Worth watching
 A few names entered or moved further into the FedRAMP process this week. None of these is authorized yet.
@@ -74,12 +71,6 @@ Initial Implementation · Dec 17, 2026 · [View →](https://fedcatalog.com/soft
 
 [See all new and changed records →](https://fedcatalog.com/new/)
 
-## No longer on the current Authorized list
-One offering that was previously shown as Authorized now appears as No Status Found in the current FedRAMP data. That can happen for several reasons, so treat this as a signal to check the current record rather than an explanation of why it changed.
-
-**Supply Chain Master Catalog (SCMC) Government Cloud Solution — Booz Allen Hamilton**  
-Previously FedRAMP Authorized · now No Status Found · [View →](https://fedcatalog.com/software/supply-chain-master-catalog-scmc-government-cloud-solution/)
-
 ## On the buying side
 Three OneGov agreements currently show an expiration date within the next 60 days:
 
@@ -94,15 +85,12 @@ That doesn’t necessarily mean the offers disappear the next day. It means that
 ## One thing I noticed
 *Draft note from the data. Keep, edit or delete before sending.*
 
-AI is showing up at more than one point in the federal software lifecycle at once. Maven AGI Conversational and Agentic AI Platform, Mesa and Pluto AI Workspace Security Platform moved in the FedRAMP process this week. Those are separate things: authorization status and procurement path aren’t the same. Seeing them side by side is why FedCatalog exists.
+AI is showing up at more than one point in the federal software lifecycle at once. Maven AGI Conversational and Agentic AI Platform and Pluto AI Workspace Security Platform moved in the FedRAMP process this week. Those are separate things: authorization status and procurement path aren’t the same. Seeing them side by side is why FedCatalog exists.
 
 ## Also this week
 Everything else that moved in the FedRAMP data, so nobody is left out:
 
-Also authorized: Mesa (Caldera AI Inc.).  
-Also entered In Process: Sand Solutions Government Cloud (SGC2) (Sand Solutions Limited Co.).  
-Also reached FedRAMP Ready: LambdaX Contract Lifecycle Management (CLM) for Government (Cognitus, an IBM Company).  
-Also entered Initial Implementation: Reflex Cloud Platform (Pynecone, Inc. (Reflex)), EQuIS Online (EarthSoft, Inc.), Medeloop Analytics (Medeloop), Regroup Mass Notification (DAIS INC (DBA Regroup)), Cimplifi Government (Cimplifi, LLC), EudiaGov (Eudia), Govern360 (AIVONS, Inc.), Deque Axe Cloud Platform (Deque Systems, Inc.), Cyfer for Government (Daylight Vision, Inc.), Fortra Mission Forge (Fortra, LLC), CSGOV (Collector Systems), FamiliaLista (Possibilitas LLC).  
+Also entered Initial Implementation: Reflex Cloud Platform (Pynecone, Inc. (Reflex)), EQuIS Online (EarthSoft, Inc.), Medeloop Analytics (Medeloop), Regroup Mass Notification (DAIS INC (DBA Regroup)), Cimplifi Government (Cimplifi, LLC), EudiaGov (Eudia), Govern360 (AIVONS, Inc.), Deque Axe Cloud Platform (Deque Systems, Inc.).  
 Other status changes: Everfox ULTRA (FedRAMP Ready → No Status Found (Delisted)), Omega Platform (Agency Authorization In Process → FedRAMP In Process).  
 
 *FedRAMP’s public data can trail a vendor’s announcement by a few days; anything that lands after this issue will be in the next one.*
