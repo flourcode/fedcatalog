@@ -1,13 +1,13 @@
 SUBJECT: Federal software changes worth knowing — Dec 29
-PREVIEW: 10 new FedRAMP authorizations, and OneGov agreements nearing expiration.
+PREVIEW: 9 new FedRAMP authorizations, and OneGov agreements nearing expiration.
 
-A fair amount moved this week. Ten offerings reached FedRAMP Authorized, and three OneGov agreements are coming up on their published expiration date. Here are the things I thought were worth knowing.
+A fair amount moved this week. Nine offerings reached FedRAMP Authorized, and three OneGov agreements are coming up on their published expiration date. Here are the things I thought were worth knowing.
 
 ## The short version
 - **Critical Event Management - GovCloud** from Everbridge reached FedRAMP Authorized at the High impact level (previously In Process). [View →](https://fedcatalog.com/software/critical-event-management-govcloud/)
 - **CMMC Space** from ATX Defense reached FedRAMP Authorized at the Moderate impact level (previously In Process). [View →](https://fedcatalog.com/software/cmmc-space/)
 - **3 OneGov agreements** (Google, Google and Docusign) currently show an expiration date within 60 days. That is the date GSA publishes, not necessarily the end of the offer; anyone relying on one should check the agreement. [View →](https://fedcatalog.com/onegov/)
-- **Tenable Government Solutions** from Tenable Public Sector entered FedRAMP In Process. Not authorized yet, but on the path. [View →](https://fedcatalog.com/software/tenable-public-sector-tenable-government-solutions-fr1814276801a/)
+- **Pluto AI Workspace Security Platform** from Pluto Security Inc. entered Initial Implementation. Not authorized yet, but on the path. [View →](https://fedcatalog.com/software/pluto-ai-workspace-security-platform/)
 
 ## Newly authorized
 Per FedRAMP’s status changelog. FedRAMP’s daily data record can trail the changelog by a week or two; each FedCatalog page shows both when they differ.
@@ -39,14 +39,8 @@ FedRAMP · Authorized Dec 14, 2026 · Previously In Process · [View in FedCatal
 **MyEvaluations.com Inc. — MyEvaluations**  
 FedRAMP · Authorized Dec 14, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/myevaluations/)
 
-**Ramp — Ramp for Government (RampGov)**  
-FedRAMP Moderate · Authorized Dec 10, 2026 · Previously Initial Implementation · [View in FedCatalog →](https://fedcatalog.com/software/ramp-for-government-rampgov/)
-
 ## Worth watching
 A few names entered or moved further into the FedRAMP process this week. None of these is authorized yet.
-
-**Tenable Government Solutions — Tenable Public Sector**  
-FedRAMP In Process · Dec 10, 2026 · [View →](https://fedcatalog.com/software/tenable-public-sector-tenable-government-solutions-fr1814276801a/)
 
 **Pluto AI Workspace Security Platform — Pluto Security Inc.**  
 Initial Implementation · Dec 15, 2026 · [View →](https://fedcatalog.com/software/pluto-ai-workspace-security-platform/)
@@ -57,9 +51,6 @@ Initial Implementation · Dec 15, 2026 · [View →](https://fedcatalog.com/soft
 **Onboard.id — UberEther**  
 Initial Implementation · Dec 14, 2026 · [View →](https://fedcatalog.com/software/onboard-id/)
 
-**Tenable Cloud Security for US Government - Ermetic — Tenable**  
-FedRAMP In Process · Dec 10, 2026 · [View →](https://fedcatalog.com/software/tenable-tenable-cloud-security-for-us-government-ermetic-fr2215045786a/)
-
 **SignalWise — Ubiety Technologies, Inc.**  
 Initial Implementation · Dec 18, 2026 · [View →](https://fedcatalog.com/software/signalwise/)
 
@@ -68,6 +59,12 @@ Initial Implementation · Dec 17, 2026 · [View →](https://fedcatalog.com/soft
 
 **Trust Swiftly for Government — Verify Swiftly LLC**  
 Initial Implementation · Dec 17, 2026 · [View →](https://fedcatalog.com/software/trust-swiftly-for-government/)
+
+**Reflex Cloud Platform — Pynecone, Inc. (Reflex)**  
+Initial Implementation · Dec 15, 2026 · [View →](https://fedcatalog.com/software/reflex-cloud-platform/)
+
+**EQuIS Online — EarthSoft, Inc.**  
+Initial Implementation · Dec 15, 2026 · [View →](https://fedcatalog.com/software/equis-online/)
 
 [See all new and changed records →](https://fedcatalog.com/new/)
 
@@ -90,7 +87,7 @@ AI is showing up at more than one point in the federal software lifecycle at onc
 ## Also this week
 Everything else that moved in the FedRAMP data, so nobody is left out:
 
-Also entered Initial Implementation: Reflex Cloud Platform (Pynecone, Inc. (Reflex)), EQuIS Online (EarthSoft, Inc.), Medeloop Analytics (Medeloop), Regroup Mass Notification (DAIS INC (DBA Regroup)), Cimplifi Government (Cimplifi, LLC), EudiaGov (Eudia), Govern360 (AIVONS, Inc.), Deque Axe Cloud Platform (Deque Systems, Inc.).  
+Also entered Initial Implementation: Medeloop Analytics (Medeloop), Regroup Mass Notification (DAIS INC (DBA Regroup)), Cimplifi Government (Cimplifi, LLC), EudiaGov (Eudia), Govern360 (AIVONS, Inc.).  
 Other status changes: Everfox ULTRA (FedRAMP Ready → No Status Found (Delisted)), Omega Platform (Agency Authorization In Process → FedRAMP In Process).  
 
 *FedRAMP’s public data can trail a vendor’s announcement by a few days; anything that lands after this issue will be in the next one.*
