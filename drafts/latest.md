@@ -88,7 +88,7 @@ AI is showing up at more than one point in the federal software lifecycle at onc
 Everything else that moved in the FedRAMP data, so nobody is left out:
 
 Also entered Initial Implementation: Medeloop Analytics (Medeloop), Regroup Mass Notification (DAIS INC (DBA Regroup)), Cimplifi Government (Cimplifi, LLC), EudiaGov (Eudia), Govern360 (AIVONS, Inc.).  
-Other status changes: Everfox ULTRA (FedRAMP Ready → No Status Found (Delisted)), Omega Platform (Agency Authorization In Process → FedRAMP In Process).  
+Other status changes: Everfox ULTRA (FedRAMP Ready → No Status Found (Delisted)).  
 
 *FedRAMP’s public data can trail a vendor’s announcement by a few days; anything that lands after this issue will be in the next one.*
 
