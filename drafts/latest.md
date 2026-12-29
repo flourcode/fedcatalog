@@ -1,16 +1,19 @@
 SUBJECT: Federal software changes worth knowing — Dec 29
-PREVIEW: 9 new FedRAMP authorizations, and OneGov agreements nearing expiration.
+PREVIEW: 8 new FedRAMP authorizations, and OneGov agreements nearing expiration.
 
-A fair amount moved this week. Nine offerings reached FedRAMP Authorized, and three OneGov agreements are coming up on their published expiration date. Here are the things I thought were worth knowing.
+A fair amount moved this week. Eight offerings reached FedRAMP Authorized, and three OneGov agreements are coming up on their published expiration date. Here are the things I thought were worth knowing.
 
 ## The short version
 - **Critical Event Management - GovCloud** from Everbridge reached FedRAMP Authorized at the High impact level (previously In Process). [View →](https://fedcatalog.com/software/critical-event-management-govcloud/)
-- **CMMC Space** from ATX Defense reached FedRAMP Authorized at the Moderate impact level (previously In Process). [View →](https://fedcatalog.com/software/cmmc-space/)
+- **Corelight Open NDR Platform** from Corelight reached FedRAMP Authorized at the Moderate impact level (previously In Process). [View →](https://fedcatalog.com/software/corelight-open-ndr-platform/)
 - **3 OneGov agreements** (Google, Google and Docusign) currently show an expiration date within 60 days. That is the date GSA publishes, not necessarily the end of the offer; anyone relying on one should check the agreement. [View →](https://fedcatalog.com/onegov/)
 - **Pluto AI Workspace Security Platform** from Pluto Security Inc. entered Initial Implementation. Not authorized yet, but on the path. [View →](https://fedcatalog.com/software/pluto-ai-workspace-security-platform/)
 
 ## Newly authorized
 Per FedRAMP’s status changelog. FedRAMP’s daily data record can trail the changelog by a week or two; each FedCatalog page shows both when they differ.
+
+**Corelight — Corelight Open NDR Platform**  
+FedRAMP Moderate · Authorized Dec 28, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/corelight-open-ndr-platform/)
 
 **ATX Defense — CMMC Space**  
 FedRAMP Moderate · Authorized Dec 18, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/cmmc-space/)
@@ -33,12 +36,6 @@ FedRAMP High · Authorized Dec 15, 2026 · Previously In Process · [View in Fed
 **MaintainX — MaintainX for Government**  
 FedRAMP · Authorized Dec 15, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/maintainx-for-government/)
 
-**Baseten Labs, Inc. — Baseten Inference Platform**  
-FedRAMP · Authorized Dec 14, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/baseten-inference-platform/)
-
-**MyEvaluations.com Inc. — MyEvaluations**  
-FedRAMP · Authorized Dec 14, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/myevaluations/)
-
 ## Worth watching
 A few names entered or moved further into the FedRAMP process this week. None of these is authorized yet.
 
@@ -47,9 +44,6 @@ Initial Implementation · Dec 15, 2026 · [View →](https://fedcatalog.com/soft
 
 **Maven AGI Conversational and Agentic AI Platform — Maven AGI, Inc.**  
 Initial Implementation · Dec 15, 2026 · [View →](https://fedcatalog.com/software/maven-agi-conversational-and-agentic-ai-platform/)
-
-**Onboard.id — UberEther**  
-Initial Implementation · Dec 14, 2026 · [View →](https://fedcatalog.com/software/onboard-id/)
 
 **SignalWise — Ubiety Technologies, Inc.**  
 Initial Implementation · Dec 18, 2026 · [View →](https://fedcatalog.com/software/signalwise/)
@@ -65,6 +59,9 @@ Initial Implementation · Dec 15, 2026 · [View →](https://fedcatalog.com/soft
 
 **EQuIS Online — EarthSoft, Inc.**  
 Initial Implementation · Dec 15, 2026 · [View →](https://fedcatalog.com/software/equis-online/)
+
+**Medeloop Analytics — Medeloop**  
+Initial Implementation · Dec 15, 2026 · [View →](https://fedcatalog.com/software/medeloop-analytics/)
 
 [See all new and changed records →](https://fedcatalog.com/new/)
 
@@ -82,13 +79,12 @@ That doesn’t necessarily mean the offers disappear the next day. It means that
 ## One thing I noticed
 *Draft note from the data. Keep, edit or delete before sending.*
 
-AI is showing up at more than one point in the federal software lifecycle at once. Maven AGI Conversational and Agentic AI Platform and Pluto AI Workspace Security Platform moved in the FedRAMP process this week. Those are separate things: authorization status and procurement path aren’t the same. Seeing them side by side is why FedCatalog exists.
+AI is showing up at more than one point in the federal software lifecycle at once. Corelight Open NDR Platform, Maven AGI Conversational and Agentic AI Platform and Pluto AI Workspace Security Platform moved in the FedRAMP process this week. Those are separate things: authorization status and procurement path aren’t the same. Seeing them side by side is why FedCatalog exists.
 
 ## Also this week
 Everything else that moved in the FedRAMP data, so nobody is left out:
 
-Also entered Initial Implementation: Medeloop Analytics (Medeloop), Regroup Mass Notification (DAIS INC (DBA Regroup)), Cimplifi Government (Cimplifi, LLC), EudiaGov (Eudia), Govern360 (AIVONS, Inc.).  
-Other status changes: Everfox ULTRA (FedRAMP Ready → No Status Found (Delisted)).  
+Also entered Initial Implementation: Regroup Mass Notification (DAIS INC (DBA Regroup)).  
 
 *FedRAMP’s public data can trail a vendor’s announcement by a few days; anything that lands after this issue will be in the next one.*
 
