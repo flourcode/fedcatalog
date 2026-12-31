@@ -4,12 +4,15 @@ PREVIEW: 6 new FedRAMP authorizations, and OneGov agreements nearing expiration.
 A quieter week. Six offerings reached FedRAMP Authorized, and three OneGov agreements are coming up on their published expiration date. Here are the things I thought were worth knowing.
 
 ## The short version
+- **Sand Solutions Government Cloud (SGC2)** from Sand Solutions Limited Co. reached FedRAMP Authorized at the listed impact level (previously In Process). [View →](https://fedcatalog.com/software/sand-solutions-government-cloud-sgc2/)
 - **Corelight Open NDR Platform** from Corelight reached FedRAMP Authorized at the Moderate impact level (previously In Process). [View →](https://fedcatalog.com/software/corelight-open-ndr-platform/)
-- **CMMC Space** from ATX Defense reached FedRAMP Authorized at the Moderate impact level (previously In Process). [View →](https://fedcatalog.com/software/cmmc-space/)
 - **3 OneGov agreements** (Google, Google and Docusign) currently show an expiration date within 60 days. That is the date GSA publishes, not necessarily the end of the offer; anyone relying on one should check the agreement. [View →](https://fedcatalog.com/onegov/)
 
 ## Newly authorized
 Per FedRAMP’s status changelog. FedRAMP’s daily data record can trail the changelog by a week or two; each FedCatalog page shows both when they differ.
+
+**Sand Solutions Limited Co. — Sand Solutions Government Cloud (SGC2)**  
+FedRAMP · Authorized Dec 30, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/sand-solutions-government-cloud-sgc2/)
 
 **Corelight — Corelight Open NDR Platform**  
 FedRAMP Moderate · Authorized Dec 28, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/corelight-open-ndr-platform/)
@@ -25,9 +28,6 @@ FedRAMP · Authorized Dec 18, 2026 · Previously In Process · [View in FedCatal
 
 **Moody’s Analytics Inc. — Moody’s for Government**  
 FedRAMP · Authorized Dec 17, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/moody-s-for-government/)
-
-**Ardoq Inc — Ardoq**  
-FedRAMP · Authorized Dec 16, 2026 · Previously In Process · [View in FedCatalog →](https://fedcatalog.com/software/ardoq/)
 
 ## Worth watching
 A few names entered or moved further into the FedRAMP process this week. None of these is authorized yet.
@@ -53,6 +53,13 @@ Three OneGov agreements currently show an expiration date within the next 60 day
 That doesn’t necessarily mean the offers disappear the next day. It means that is the expiration date currently published by GSA, so anyone relying on one of these paths should check the agreement.
 
 [View the OneGov agreements →](https://fedcatalog.com/onegov/)
+
+## Also this week
+Everything else that moved in the FedRAMP data, so nobody is left out:
+
+Other status changes: Grok for Government (Agency Authorization In Process → FedRAMP In Process).  
+
+*FedRAMP’s public data can trail a vendor’s announcement by a few days; anything that lands after this issue will be in the next one.*
 
 **Want everything?**  
 FedCatalog tracks the full changelog, including Initial Implementation records, status changes and newly authorized offerings. [See everything that changed →](https://fedcatalog.com/new/)
